@@ -5,24 +5,25 @@ import type { Metadata, Viewport } from 'next';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Kudurupaka Upender · Senior Node.js Developer',
+    default: 'Kudurupaka Upender · Senior Full Stack Engineer',
     template: '%s',
   },
   description:
-    'Senior Backend Developer with 4.3+ years building scalable Node.js, Express.js, and PostgreSQL systems — multi-tenant SaaS, RBAC, Redis, and event-driven architecture.',
+    'Full Stack Engineer with 4+ years building production SaaS across Node.js/Express and React/Next.js — multi-tenant architecture, JWT/OAuth2/RBAC, Redis & BullMQ, deployed on AWS.',
   keywords: [
+    'Full Stack Engineer',
     'Node.js Developer',
-    'Backend Engineer',
+    'React',
+    'Next.js',
     'PostgreSQL',
-    'Redis',
     'Microservices',
     'Kudurupaka Upender',
   ],
   authors: [{ name: 'Kudurupaka Upender' }],
   openGraph: {
-    title: 'Kudurupaka Upender · Senior Node.js Developer',
+    title: 'Kudurupaka Upender · Senior Full Stack Engineer',
     description:
-      'Backend systems with real architecture — multi-tenant SaaS, event-driven workflows, and real-time pipelines.',
+      'Production SaaS across a Node.js and React/Next.js stack — multi-tenant architecture, event-driven workflows, and real-time pipelines.',
     type: 'website',
   },
 };
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#0a0e1a',
+  themeColor: '#f6f8fc',
 };
 
 interface RootLayoutProps {

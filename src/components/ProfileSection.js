@@ -6,7 +6,7 @@ export default function ProfileSection() {
   return (
     <section className={styles.hero}>
       <div className={`container ${styles.grid}`}>
-        <div className={`${styles.copy} fade-up`}>
+        <div className={styles.copy}>
           <div className={styles.avatarRow}>
             <img src="/upender.jpg" alt={profile.name} className={styles.avatar} />
             <span className={styles.available}>
@@ -17,7 +17,9 @@ export default function ProfileSection() {
           <span className="eyebrow">{profile.tagline}</span>
           <h1 className={styles.name}>
             {profile.name.split(' ')[0]}{' '}
-            <span className="gradient-text">{profile.name.split(' ').slice(1).join(' ')}</span>
+            <span className="gradient-text">
+              {profile.name.split(' ').slice(1).join(' ')}
+            </span>
           </h1>
           <p className={styles.role}>{profile.title}</p>
           <p className={styles.summary}>{profile.summary}</p>
@@ -32,10 +34,20 @@ export default function ProfileSection() {
           </div>
 
           <div className={styles.social}>
-            <a href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a
+              href={profile.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
               <FaLinkedin />
             </a>
-            <a href={profile.socials.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a
+              href={profile.socials.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
               <FaGithub />
             </a>
             <a href={profile.socials.email} aria-label="Email">
@@ -44,38 +56,77 @@ export default function ProfileSection() {
           </div>
         </div>
 
-        {/* Animated architecture visual */}
-        <div className={`${styles.visual} fade-up`}>
+        <div className={styles.visual}>
           <div className={styles.window}>
             <div className={styles.windowBar}>
               <span /> <span /> <span />
-              {/* <code>request-lifecycle.ts</code> */}
+              <code>backend-profile</code>
             </div>
-            <svg viewBox="0 0 320 280" xmlns="http://www.w3.org/2000/svg" className={styles.diagram}>
-              {/* connectors */}
+            <svg
+              viewBox="0 0 420 320"
+              xmlns="http://www.w3.org/2000/svg"
+              className={styles.diagram}
+              role="img"
+              aria-label="Backend architecture overview"
+            >
               {[
-                'M 160 44 L 160 92',
-                'M 160 128 L 160 176',
-                'M 160 212 L 160 248',
-              ].map((d, i) => (
+                { d: 'M 105 68 L 105 95' },
+                { d: 'M 105 143 L 105 170' },
+                { d: 'M 105 218 L 105 245' },
+                { d: 'M 190 269 L 230 269' },
+                { d: 'M 190 194 L 230 156', dashed: true },
+              ].map((c, i) => (
                 <g key={i}>
-                  <path d={d} stroke="var(--border)" strokeWidth="2" fill="none" />
-                  <circle r="4" fill="var(--cyan)">
-                    <animateMotion dur="1.8s" repeatCount="indefinite" path={d} begin={`${i * 0.35}s`} />
+                  <path
+                    d={c.d}
+                    stroke="var(--border)"
+                    strokeWidth="2"
+                    fill="none"
+                    strokeDasharray={c.dashed ? '5 5' : 'none'}
+                  />
+                  <circle r="4" fill={c.dashed ? 'var(--red)' : 'var(--cyan)'}>
+                    <animateMotion
+                      dur="1.8s"
+                      repeatCount="indefinite"
+                      path={c.d}
+                      begin={`${i * 0.3}s`}
+                    />
+                    <animate
+                      attributeName="opacity"
+                      values="0;1;1;0"
+                      dur="1.8s"
+                      repeatCount="indefinite"
+                      begin={`${i * 0.3}s`}
+                    />
                   </circle>
                 </g>
               ))}
               {[
-                { y: 8, label: 'Client', sub: 'HTTP request', c: 'var(--blue)' },
-                { y: 92, label: 'Controller → Service', sub: 'validate · authorize', c: 'var(--cyan)' },
-                { y: 176, label: 'Repository', sub: 'Sequelize / Prisma', c: 'var(--purple)' },
-                { y: 248, label: 'PostgreSQL · Redis', sub: 'persist · cache', c: 'var(--green)' },
+                { x: 20, y: 20, label: 'Next.js / React', sub: 'browser', c: 'var(--blue)' },
+                { x: 20, y: 95, label: 'Express API', sub: 'JWT · RBAC', c: 'var(--cyan)' },
+                { x: 20, y: 170, label: 'Service Layer', sub: 'business logic', c: 'var(--purple)' },
+                { x: 20, y: 245, label: 'Repository', sub: 'Sequelize · Prisma', c: 'var(--purple)' },
+                { x: 230, y: 132, label: 'Redis · BullMQ', sub: 'cache · jobs', c: 'var(--red)' },
+                { x: 230, y: 245, label: 'PostgreSQL', sub: 'persisted data', c: 'var(--green)' },
               ].map((n, i) => (
                 <g key={i}>
-                  <rect x="40" y={n.y} width="240" height="36" rx="9" fill="var(--surface)" stroke={n.c} strokeWidth="1.5" />
-                  <rect x="40" y={n.y} width="4" height="36" rx="2" fill={n.c} />
-                  <text x="56" y={n.y + 16} className="node-label">{n.label}</text>
-                  <text x="56" y={n.y + 29} className="node-sub">{n.sub}</text>
+                  <rect
+                    x={n.x}
+                    y={n.y}
+                    width="170"
+                    height="48"
+                    rx="10"
+                    fill="var(--surface)"
+                    stroke={n.c}
+                    strokeWidth="1.5"
+                  />
+                  <rect x={n.x} y={n.y} width="4" height="48" rx="2" fill={n.c} />
+                  <text x={n.x + 16} y={n.y + 22} className="node-label">
+                    {n.label}
+                  </text>
+                  <text x={n.x + 16} y={n.y + 38} className="node-sub">
+                    {n.sub}
+                  </text>
                 </g>
               ))}
             </svg>

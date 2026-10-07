@@ -6,14 +6,14 @@
 export const profile = {
   name: 'Kudurupaka Upender',
   shortName: 'Upender',
-  title: 'Senior Node.js Developer',
-  tagline: 'Backend Architecture · PostgreSQL · GCP · Event-Driven Systems',
+  title: 'Senior Software Engineer',
+  tagline: 'Node.js · Software Engineering · REST APIs · Multi-tenant SaaS',
   location: 'Hyderabad, Telangana, India',
   email: 'kudurupakaupender157@gmail.com',
   phone: '+91 7075306405',
-  yearsExperience: '4.6',
+  yearsExperience: '4.6+',
   summary:
-    'Senior Backend Developer with 4.6 years of experience building scalable, secure, and high-performance backend systems using Node.js, Express.js, and PostgreSQL. I design clean REST API architectures (Controller → Service → Repository), implement JWT/OAuth2/RBAC authentication, and integrate Redis for caching and real-time event-driven systems — with a strong focus on code quality, observability, and scalable SaaS architecture.',
+    'Senior Software Engineer with 4.6+ years designing, shipping, and operating production SaaS systems on Node.js. I own the backend end-to-end: data modeling, API design, multi-tenant architecture, auth, caching, background processing, and real-time pipelines — deployed on AWS. Core strength is building systems that scale: database-per-tenant isolation, idempotent event processing, and cache-driven latency reduction.',
   socials: {
     linkedin: 'https://www.linkedin.com/in/kudurupaka-upender-0b59368b/',
     github: 'https://github.com/Upender5',
@@ -26,66 +26,63 @@ export const profile = {
 export const coreSkills = [
   'Node.js',
   'Express.js',
-  'TypeScript',
   'PostgreSQL',
   'MySQL',
   'Redis',
-  'Sequelize',
   'BullMQ',
-  'Socket.IO',
-  'Docker',
   'AWS',
-  'GCP',
+  'Docker',
+  'MongoDB',
+  'React.js',
+  'TypeScript',
+  'Socket.IO',
+  'MQTT',
 ];
 
 export const skills = [
   {
-    category: 'Languages & Frameworks',
-    items: ['Node.js', 'JavaScript', 'TypeScript', 'Express.js', 'NestJS', 'Koa.js', 'Java', 'Spring Boot'],
+    category: 'Backend',
+    items: ['Node.js', 'Express.js', 'Koa.js', 'REST APIs'],
   },
   {
     category: 'Databases',
-    items: ['PostgreSQL', 'MySQL', 'MongoDB'],
+    items: ['MySQL', 'PostgreSQL', 'MongoDB', 'MS SQL'],
   },
   {
-    category: 'ORM / Data Modeling',
-    items: ['Sequelize', 'Prisma', 'TypeORM', 'Schema design', 'Migrations'],
+    category: 'Caching / Messaging',
+    items: ['Redis', 'BullMQ', 'Redis Pub/Sub', 'MQTT'],
   },
   {
-    category: 'Auth & Security',
-    items: ['JWT', 'OAuth2', 'RBAC', 'Role-based access control', 'Secure API design'],
+    category: 'Frontend',
+    items: ['React', 'Next.js', 'JavaScript', 'TypeScript'],
   },
   {
-    category: 'Caching & Messaging',
-    items: ['Redis', 'Redis Pub/Sub', 'BullMQ', 'MQTT', 'Socket.IO'],
+    category: 'Cloud / DevOps',
+    items: ['AWS', 'Docker', 'PM2', 'GitHub Actions', 'CI/CD'],
   },
   {
-    category: 'Cloud & DevOps',
-    items: ['AWS (EC2, S3)', 'GCP (Cloud Run, Cloud SQL)', 'Docker', 'PM2', 'GitHub Actions', 'CI/CD'],
-  },
-  {
-    category: 'Tooling',
-    items: ['Git', 'GitLab', 'Bitbucket', 'Linux', 'Winston', 'Pino'],
+    category: 'Security',
+    items: ['JWT', 'OAuth2', 'RBAC', 'HMAC-SHA256'],
   },
   {
     category: 'Architecture',
-    items: ['Microservices', 'Event-driven systems', 'Clean architecture', 'Multi-tenant SaaS'],
+    items: ['Microservices', 'Event-driven', 'Multi-tenant SaaS'],
   },
 ];
 
 export const experience = [
   {
     role: 'Senior Software Engineer',
-    company: 'Kapil Knowledge Hub (InfozIT)',
-    period: 'Dec 2024 – Jun 2026',
+    company: 'InfozIT Solutions Pvt Ltd. (Kapil Knowledge Hub)',
+    period: 'Dec 2024 – June 2026',
     location: 'Hyderabad',
     highlights: [
-      'Developing EmplaiHRMS, a multi-tenant SaaS HRMS platform using Node.js, Express.js, and PostgreSQL/MySQL with a clean Controller → Service → Repository architecture.',
-      'Designed scalable RESTful APIs for employee lifecycle modules: onboarding, attendance, payroll, and workflows.',
-      'Implemented JWT authentication and RBAC for multi-tenant user management with granular permission systems.',
-      'Integrated Redis for session management and performance optimization across high-concurrency endpoints.',
-      'Implemented structured + audit logging to track user actions and data changes across the platform.',
-      'Optimized complex PostgreSQL queries with proper indexing, reducing response times for reporting modules.',
+      'Architected EmplaiHRMS end-to-end — data modeling, API design, auth, tenant isolation, async workflows across onboarding, attendance, payroll, and workflow modules.',
+      'Database-per-tenant isolation: on subscription, automated service generates isolated MySQL schema (~100 linked tables) via Sequelize migrations — zero cross-tenant leakage.',
+      'Global master-catalog DB for subdomain routing + separated audit/log DB for compliance events without impacting transaction throughput.',
+      'BullMQ worker pools for bulk CSV/Excel import, policy-cascade updates, and monthly payroll — micro-batch processing without locking core tables.',
+      'JWT auth with tenant-level RBAC; AES-256-encrypted PDFs in S3 via short-lived presigned URLs.',
+      'Redis caching cut API latency ~60% (500ms → 200ms) on high-traffic endpoints.',
     ],
   },
   {
@@ -94,23 +91,23 @@ export const experience = [
     period: 'Aug 2023 – Sep 2024',
     location: 'Hyderabad',
     highlights: [
-      'Built and maintained scalable backend services using Node.js and Express.js following RESTful best practices.',
+      'Built scalable backend services with Node.js and Express.js following RESTful best practices.',
       'Designed and optimized PostgreSQL schemas, complex joins, and indexed queries for performance-critical features.',
-      'Implemented secure authentication with JWT and OAuth2 for third-party integrations (YouTube, Facebook APIs).',
-      'Integrated Razorpay payment gateway with subscription billing logic and event-driven webhook handling.',
-      'Implemented Redis caching to reduce database load and improve API response times.',
+      'Secure authentication with JWT and OAuth2 for third-party integrations (YouTube, Facebook APIs).',
+      'Razorpay payment gateway with subscription billing and event-driven webhook handling.',
+      'Redis caching to reduce database load and improve API response times.',
     ],
   },
   {
     role: 'Trainee Software Developer',
-    company: 'Rubus Digital Pvt Ltd',
+    company: 'Rubus Digital Pvt. Ltd. (Demerged from Envision Enterprise Pvt. Ltd.)',
     period: 'Aug 2021 – Jul 2023',
     location: 'Hyderabad',
     highlights: [
-      'Developed backend services and RESTful APIs with Node.js, PostgreSQL integrations, and ORM-based modeling.',
-      'Built real-time systems using Redis Pub/Sub and MQTT for live event monitoring and message processing.',
-      'Contributed to containerized desktop and web applications using Electron.js and Node.js backend services.',
-      'Supported CI/CD pipeline maintenance and QA processes ensuring production stability.',
+      'Backend services and RESTful APIs with Node.js, PostgreSQL, and ORM-based modeling.',
+      'Real-time systems using Redis Pub/Sub and MQTT for live event monitoring and message processing.',
+      'Containerized desktop and web applications using Electron.js and Node.js backend services.',
+      'CI/CD pipeline maintenance and QA processes ensuring production stability.',
     ],
   },
 ];
@@ -129,11 +126,206 @@ export const education = [
 ];
 
 // ---------------------------------------------------------------------------
-// Projects. `kind` is 'professional' or 'personal'.
-// Optional rich fields:
-//   architecture: { name?, nodes, edges }   er: { tables, relations }
-//   workflow: { title, steps }              journey: { title, stages }
-//   docs: [ { title, body:[], bullets?:[] } ]
+// Skeletographia — interactive engineering graph data.
+// Each node: id, label, sub, parent (for tree rendering), group
+// ---------------------------------------------------------------------------
+
+export const skeletographia = {
+  root: 'UPENDER',
+  nodes: [
+    { id: 'upender', label: 'UPENDER', sub: 'Senior Backend Engineer', parent: null, group: 'root' },
+    { id: 'engineering', label: 'ENGINEERING', sub: '4.6+ years production', parent: 'upender', group: 'level1' },
+    { id: 'backend', label: 'BACKEND', sub: 'Node.js · Express', parent: 'engineering', group: 'branch' },
+    { id: 'data', label: 'DATA', sub: 'MySQL · PostgreSQL · MongoDB', parent: 'engineering', group: 'branch' },
+    { id: 'cloud', label: 'CLOUD', sub: 'AWS · Docker · CI/CD', parent: 'engineering', group: 'branch' },
+    // Backend leaf nodes
+    { id: 'nodejs', label: 'Node.js', sub: 'Runtime', parent: 'backend', group: 'leaf' },
+    { id: 'express', label: 'Express', sub: 'HTTP framework', parent: 'backend', group: 'leaf' },
+    { id: 'rest', label: 'REST APIs', sub: 'Resource design', parent: 'backend', group: 'leaf' },
+    { id: 'auth', label: 'Auth', sub: 'JWT · OAuth2 · RBAC', parent: 'backend', group: 'leaf' },
+    // Data leaf nodes
+    { id: 'mysql', label: 'MySQL', sub: 'Relational', parent: 'data', group: 'leaf' },
+    { id: 'postgres', label: 'PostgreSQL', sub: 'Relational', parent: 'data', group: 'leaf' },
+    { id: 'mongo', label: 'MongoDB', sub: 'Document', parent: 'data', group: 'leaf' },
+    { id: 'redis', label: 'Redis', sub: 'Cache · Pub/Sub · Queue', parent: 'data', group: 'leaf' },
+    { id: 'bullmq', label: 'BullMQ', sub: 'Job queues', parent: 'data', group: 'leaf' },
+    // Cloud leaf nodes
+    { id: 'aws', label: 'AWS', sub: 'EC2 · S3 · Cloud SQL', parent: 'cloud', group: 'leaf' },
+    { id: 'docker', label: 'Docker', sub: 'Containers', parent: 'cloud', group: 'leaf' },
+    { id: 'cicd', label: 'CI/CD', sub: 'GitHub Actions', parent: 'cloud', group: 'leaf' },
+    // Architecture
+    { id: 'architecture', label: 'ARCHITECTURE', sub: 'How I structure systems', parent: 'engineering', group: 'level1' },
+    { id: 'saas', label: 'SaaS', sub: 'Multi-tenant', parent: 'architecture', group: 'leaf' },
+    { id: 'microservices', label: 'Microservices', sub: 'Independent services', parent: 'architecture', group: 'leaf' },
+    { id: 'events', label: 'Events', sub: 'Event-driven', parent: 'architecture', group: 'leaf' },
+    // Projects
+    { id: 'projects', label: 'PROJECTS', sub: 'What I built', parent: 'engineering', group: 'level1' },
+    { id: 'emplai', label: 'EmplaiHRMS', sub: 'Multi-tenant HRMS', parent: 'projects', group: 'leaf' },
+    { id: 'mediawall', label: 'MediaWall', sub: 'Media streaming SaaS', parent: 'projects', group: 'leaf' },
+    { id: 'iwai', label: 'IWAI Gate', sub: 'Real-time vehicle tracking', parent: 'projects', group: 'leaf' },
+  ],
+  // Technology → Project relationships
+  relations: [
+    { from: 'nodejs', to: 'emplai', label: 'powers' },
+    { from: 'express', to: 'emplai', label: 'API layer' },
+    { from: 'mysql', to: 'emplai', label: 'per-tenant DB' },
+    { from: 'redis', to: 'emplai', label: 'cache · queue' },
+    { from: 'bullmq', to: 'emplai', label: 'background jobs' },
+    { from: 'nodejs', to: 'mediawall', label: 'runtime' },
+    { from: 'mongo', to: 'mediawall', label: 'data store' },
+    { from: 'redis', to: 'mediawall', label: 'pub/sub · guard' },
+    { from: 'auth', to: 'mediawall', label: 'RBAC' },
+    { from: 'nodejs', to: 'iwai', label: 'runtime' },
+    { from: 'postgres', to: 'iwai', label: 'audit trail' },
+    { from: 'redis', to: 'iwai', label: 'live fan-out' },
+    { from: 'mqtt', to: 'iwai', label: 'device events' },
+    { from: 'nodejs', to: 'saas', label: 'builds' },
+    { from: 'mysql', to: 'saas', label: 'isolated schemas' },
+    { from: 'redis', to: 'events', label: 'Pub/Sub' },
+    { from: 'bullmq', to: 'events', label: 'delayed jobs' },
+    { from: 'aws', to: 'emplai', label: 'host · storage' },
+    { from: 'docker', to: 'emplai', label: 'deployment' },
+    { from: 'cicd', to: 'emplai', label: 'pipeline' },
+  ],
+  // Node detail content — shown when a node is selected
+  details: {
+    redis: {
+      title: 'Redis',
+      usedFor: ['Caching', 'Pub/Sub', 'Queue infrastructure', 'Rate limiting', 'Webhook dedup'],
+      projects: ['EmplaiHRMS', 'MediaWall', 'IWAI Gate'],
+      concepts: ['Cache invalidation', 'TTL strategies', 'Pub/Sub channels', 'Background processing', 'Lua scripts for atomic ops'],
+    },
+    mysql: {
+      title: 'MySQL',
+      usedFor: ['Tenant-isolated schemas', 'Transactional data', 'Audit trails', 'HRMS data'],
+      projects: ['EmplaiHRMS'],
+      concepts: ['Database-per-tenant isolation', 'Sequelize migrations', 'Index optimization', 'Connection pooling'],
+    },
+    'bullmq': {
+      title: 'BullMQ',
+      usedFor: ['Bulk CSV/Excel import', 'Payroll computation', 'PDF generation', 'Delayed scheduling', 'Catch-up queues'],
+      projects: ['EmplaiHRMS', 'MediaWall'],
+      concepts: ['Worker pools', 'Micro-batch processing', 'Idempotent jobs', 'Delayed/dead-letter queues', 'Cron triggers'],
+    },
+    mqtt: {
+      title: 'MQTT',
+      usedFor: ['Gate hardware events', 'Device communication', 'Lightweight pub/sub'],
+      projects: ['IWAI Gate'],
+      concepts: ['Publish/subscribe', 'QoS levels', 'Retained messages', 'Lightweight protocol for unreliable networks'],
+    },
+    socketio: {
+      title: 'Socket.IO',
+      usedFor: ['Real-time alerts', 'Dashboard updates', 'Live stream health', 'Approval notifications'],
+      projects: ['EmplaiHRMS', 'MediaWall'],
+      concepts: ['WebSocket fallback', 'Rooms', 'Broadcast', 'Acknowledgements'],
+    },
+    aws: {
+      title: 'AWS',
+      usedFor: ['Hosting', 'Object storage', 'Database', 'CDN'],
+      projects: ['EmplaiHRMS'],
+      concepts: ['EC2 + PM2 clustering', 'S3 encrypted storage', 'Presigned URLs', 'Cloud SQL'],
+    },
+  },
+};
+
+export const engineeringDecisions = [
+  {
+    title: 'Why Node.js?',
+    problem: 'Need a runtime that handles many concurrent I/O-bound connections efficiently — API gateways, real-time pipelines, and background job coordination.',
+    decision: 'Node.js with a non-blocking event loop is the natural fit for I/O-heavy backend services. The shared JavaScript stack across frontend (Next.js) and backend reduces context switching.',
+    tradeoff: 'Single-threaded CPU work (heavy computation, PDF rendering) must be offloaded to workers — BullMQ handles this cleanly.',
+  },
+  {
+    title: 'Why Redis?',
+    problem: 'Frequent reads on hot endpoints were creating unnecessary database load, and we needed a fast coordination layer for queues and pub/sub.',
+    decision: 'Redis as the central caching, queue, and pub/sub layer — one tool serving three purposes.',
+    tradeoff: 'Redis introduces an extra dependency and cache invalidation complexity, but the ~60% latency reduction and decoupling payoff is substantial.',
+  },
+  {
+    title: 'Why database-per-tenant?',
+    problem: 'Shared-database multi-tenancy risks data leakage between tenants at scale. Query middleware can help but is a single point of failure.',
+    decision: 'Each tenant gets a fully isolated MySQL schema, provisioned automatically on subscription. The gateway resolves the tenant from the subdomain and binds the connection.',
+    tradeoff: 'More complex provisioning and migration pipelines, but zero cross-tenant data risk and per-tenant performance isolation.',
+  },
+  {
+    title: 'Why MySQL for HRMS?',
+    problem: 'HR data is relational by nature — employees, departments, policies, payroll — with complex joins and strict consistency requirements.',
+    decision: 'MySQL with Sequelize ORM provides relational integrity, mature tooling, and predictable query patterns for structured HR data.',
+    tradeoff: 'No native document flexibility, but HR schemas are well-defined and rarely need unstructured fields.',
+  },
+  {
+    title: 'Why MQTT for IWAI?',
+    problem: 'Gate hardware sends events over unreliable field networks. HTTP polling would drop events and add overhead.',
+    decision: 'MQTT — a lightweight publish/subscribe protocol designed for unreliable networks. Gate devices publish scan events; the API consumes them decoupled from the hardware.',
+    tradeoff: 'Added infrastructure (MQTT broker) but dramatically more reliable than HTTP for intermittent connectivity.',
+  },
+  {
+    title: 'Why Socket.IO?',
+    problem: 'Dashboards need instant updates when approvals, processing, or stream health changes — polling adds latency and load.',
+    decision: 'Socket.IO for real-time bidirectional communication with automatic fallback to long-polling for restrictive networks.',
+    tradeoff: 'Stateful connections at scale require careful handling (rooms, namespaces), but the developer experience and fallback behavior are worth it.',
+  },
+  {
+    title: 'Why BullMQ?',
+    problem: 'Heavy work (bulk imports, payroll, PDF generation) blocks the request cycle if done inline. Need reliable background processing with retries.',
+    decision: 'BullMQ backed by Redis — reliable job queues with delayed jobs, dead-letter handling, and worker pools.',
+    tradeoff: 'Additional infrastructure (Redis + workers) but clean separation of concerns and horizontal scalability.',
+  },
+  {
+    title: 'How authentication works',
+    problem: 'Multi-tenant SaaS needs secure, isolated auth that works across subdomains without leaking sessions.',
+    decision: 'JWT access tokens (short-lived) + HttpOnly, SameSite refresh cookies that slide the session. Tenant middleware resolves the tenant from the subdomain on every request.',
+    tradeoff: 'Cookie-based refresh is simpler than token rotation, but requires careful CSRF and expiry tuning.',
+  },
+];
+
+// ---------------------------------------------------------------------------
+// Architecture Lab — "how I would design" examples
+// ---------------------------------------------------------------------------
+
+export const architectureLab = [
+  {
+    title: 'Multi-tenant SaaS',
+    subtitle: 'How I would design a tenant-isolated platform',
+    steps: [
+      { label: 'Requirements', sub: 'Isolation · Scalability · Compliance', accent: 'blue' },
+      { label: 'Architecture', sub: 'DB-per-tenant + gateway', accent: 'cyan' },
+      { label: 'Data model', sub: 'Global catalog + per-tenant schema', accent: 'purple' },
+      { label: 'Caching', sub: 'Redis per-tenant cache with TTL', accent: 'red' },
+      { label: 'Queues', sub: 'BullMQ for async work', accent: 'blue' },
+      { label: 'Scaling', sub: 'Stateless API + read replicas', accent: 'cyan' },
+      { label: 'Failure', sub: 'Circuit breakers + graceful degradation', accent: 'purple' },
+      { label: 'Security', sub: 'JWT · RBAC · Audit logging', accent: 'green' },
+    ],
+  },
+  {
+    title: 'Real-time Notification System',
+    subtitle: 'How I would design push notifications at scale',
+    steps: [
+      { label: 'Requirements', sub: 'Low latency · Reliable delivery', accent: 'blue' },
+      { label: 'Ingestion', sub: 'API gateway + validation', accent: 'cyan' },
+      { label: 'Queue', sub: 'BullMQ priority queues', accent: 'purple' },
+      { label: 'Delivery', sub: 'WebSocket + fallback polling', accent: 'red' },
+      { label: 'Persistence', sub: 'PostgreSQL + Redis recent cache', accent: 'green' },
+      { label: 'Scaling', sub: 'Consumer groups + horizontal workers', accent: 'blue' },
+    ],
+  },
+  {
+    title: 'Job Queue System',
+    subtitle: 'How I would design a distributed task queue',
+    steps: [
+      { label: 'Requirements', sub: 'Reliable · Retriable · Observable', accent: 'blue' },
+      { label: 'Queue', sub: 'Redis-backed with priority', accent: 'cyan' },
+      { label: 'Workers', sub: 'Pooled + idempotent handlers', accent: 'purple' },
+      { label: 'Dead-letter', sub: 'Failed job inspection + replay', accent: 'red' },
+      { label: 'Metrics', sub: 'Prometheus + dashboards', accent: 'green' },
+      { label: 'Scaling', sub: 'Add workers → throughput rises', accent: 'blue' },
+    ],
+  },
+];
+
+// ---------------------------------------------------------------------------
+// Projects
 // ---------------------------------------------------------------------------
 
 export const projects = [
@@ -203,46 +395,13 @@ export const projects = [
     },
     er: {
       tables: [
-        { name: 'tenants', x: 30, y: 40, columns: [
-          { name: 'id', type: 'uuid', key: 'PK' },
-          { name: 'company_name', type: 'varchar' },
-          { name: 'subdomain', type: 'varchar' },
-          { name: 'status', type: 'enum' },
-        ] },
-        { name: 'users', x: 300, y: 30, columns: [
-          { name: 'id', type: 'uuid', key: 'PK' },
-          { name: 'tenant_id', type: 'uuid', key: 'FK' },
-          { name: 'emp_id_code', type: 'varchar' },
-          { name: 'email', type: 'varchar' },
-          { name: 'role', type: 'varchar' },
-        ] },
-        { name: 'custom_field_values', x: 300, y: 250, columns: [
-          { name: 'id', type: 'bigint', key: 'PK' },
-          { name: 'user_id', type: 'uuid', key: 'FK' },
-          { name: 'field_id', type: 'uuid', key: 'FK' },
-          { name: 'value', type: 'text' },
-        ] },
-        { name: 'attendance_records', x: 580, y: 30, columns: [
-          { name: 'id', type: 'uuid', key: 'PK' },
-          { name: 'user_id', type: 'uuid', key: 'FK' },
-          { name: 'punch_in', type: 'datetime' },
-          { name: 'punch_out', type: 'datetime' },
-          { name: 'status', type: 'enum' },
-        ] },
-        { name: 'employee_payslips', x: 580, y: 250, columns: [
-          { name: 'id', type: 'uuid', key: 'PK' },
-          { name: 'user_id', type: 'uuid', key: 'FK' },
-          { name: 'gross_salary', type: 'decimal' },
-          { name: 'deductions', type: 'decimal' },
-          { name: 'net_salary', type: 'decimal' },
-        ] },
+        { name: 'tenants', x: 30, y: 40, columns: [{ name: 'id', type: 'uuid', key: 'PK' }, { name: 'company_name', type: 'varchar' }, { name: 'subdomain', type: 'varchar' }, { name: 'status', type: 'enum' }] },
+        { name: 'users', x: 300, y: 30, columns: [{ name: 'id', type: 'uuid', key: 'PK' }, { name: 'tenant_id', type: 'uuid', key: 'FK' }, { name: 'emp_id_code', type: 'varchar' }, { name: 'email', type: 'varchar' }, { name: 'role', type: 'varchar' }] },
+        { name: 'custom_field_values', x: 300, y: 250, columns: [{ name: 'id', type: 'bigint', key: 'PK' }, { name: 'user_id', type: 'uuid', key: 'FK' }, { name: 'field_id', type: 'uuid', key: 'FK' }, { name: 'value', type: 'text' }] },
+        { name: 'attendance_records', x: 580, y: 30, columns: [{ name: 'id', type: 'uuid', key: 'PK' }, { name: 'user_id', type: 'uuid', key: 'FK' }, { name: 'punch_in', type: 'datetime' }, { name: 'punch_out', type: 'datetime' }, { name: 'status', type: 'enum' }] },
+        { name: 'employee_payslips', x: 580, y: 250, columns: [{ name: 'id', type: 'uuid', key: 'PK' }, { name: 'user_id', type: 'uuid', key: 'FK' }, { name: 'gross_salary', type: 'decimal' }, { name: 'deductions', type: 'decimal' }, { name: 'net_salary', type: 'decimal' }] },
       ],
-      relations: [
-        { from: 'tenants', to: 'users', label: '1:N' },
-        { from: 'users', to: 'custom_field_values', label: '1:N' },
-        { from: 'users', to: 'attendance_records', label: '1:N' },
-        { from: 'users', to: 'employee_payslips', label: '1:N' },
-      ],
+      relations: [{ from: 'tenants', to: 'users', label: '1:N' }, { from: 'users', to: 'custom_field_values', label: '1:N' }, { from: 'users', to: 'attendance_records', label: '1:N' }, { from: 'users', to: 'employee_payslips', label: '1:N' }],
     },
     workflow: {
       title: 'Biometric offline catch-up (idempotent ingestion)',
@@ -258,39 +417,23 @@ export const projects = [
     docs: [
       {
         title: 'What it does',
-        body: [
-          'EmplaiHRMS is a SaaS HR platform built for mid-to-large enterprises. It centralises workforce data and automates the full employee lifecycle: onboarding, attendance, leave, internal requests, and payroll — with talent modules (performance, onboarding, LMS) in a second phase.',
-          'The product ships 8 modules in total. Phase 1 delivered the operational core (User Management with custom fields & document generation, Attendance, Leave, Request/Helpdesk, and Payroll). Phase 2 covers Performance (OKRs & 360° feedback), Onboarding portals, and a SCORM-compliant LMS.',
-        ],
+        body: ['EmplaiHRMS is a SaaS HR platform built for mid-to-large enterprises. It centralises workforce data and automates the full employee lifecycle: onboarding, attendance, leave, internal requests, and payroll — with talent modules (performance, onboarding, LMS) in a second phase.', 'The product ships 8 modules in total. Phase 1 delivered the operational core (User Management with custom fields & document generation, Attendance, Leave, Request/Helpdesk, and Payroll). Phase 2 covers Performance (OKRs & 360° feedback), Onboarding portals, and a SCORM-compliant LMS.'],
       },
       {
         title: 'Multi-tenancy & dynamic login',
-        body: [
-          'Every client gets a branded subdomain (e.g. acme.app.emplaihrms.com). A custom Express tenant-isolation middleware reads the Host header, resolves the tenant from a global master catalog, and binds that client\'s isolated database connection to the request — so data can never bleed across organisations.',
-          'Authentication uses "silent login": short-lived JWT access tokens paired with secure HttpOnly, SameSite refresh cookies that slide the session in the background, so active users stay logged in without hard timeouts. A Redis-backed rate limiter protects login and password-reset endpoints from brute-force attacks.',
-        ],
+        body: ['Every client gets a branded subdomain (e.g. acme.app.emplaihrms.com). A custom Express tenant-isolation middleware reads the Host header, resolves the tenant from a global master catalog, and binds that client\'s isolated database connection to the request — so data can never bleed across organisations.', 'Authentication uses "silent login": short-lived JWT access tokens paired with secure HttpOnly, SameSite refresh cookies that slide the session in the background, so active users stay logged in without hard timeouts. A Redis-backed rate limiter protects login and password-reset endpoints from brute-force attacks.'],
       },
       {
         title: 'Database architecture',
-        body: [
-          'The platform uses an Isolated Multi-Tenant Database Architecture with three layers: a Global Master Catalog (subdomain routing, subscriptions, billing), one Isolated Tenant Database per client (~100 interlinked tables — config, employees, attendance, leave, payroll), and a Centralized Audit/Logger database for security and compliance tracking.',
-          'When a lead converts to a paying client, the system dynamically creates a fresh isolated schema, runs all Sequelize migrations to build the ~100 tables with indexes and constraints, then a Seeding Engine injects base data (tax brackets, holidays, geographies) and applies the package\'s feature/limit flags.',
-        ],
+        body: ['The platform uses an Isolated Multi-Tenant Database Architecture with three layers: a Global Master Catalog (subdomain routing, subscriptions, billing), one Isolated Tenant Database per client (~100 interlinked tables — config, employees, attendance, leave, payroll), and a Centralized Audit/Logger database for security and compliance tracking.', 'When a lead converts to a paying client, the system dynamically creates a fresh isolated schema, runs all Sequelize migrations to build the ~100 tables with indexes and constraints, then a Seeding Engine injects base data (tax brackets, holidays, geographies) and applies the package\'s feature/limit flags.'],
       },
       {
         title: 'Async ecosystem & hard problems',
-        body: [
-          'Heavy work never blocks the request cycle. BullMQ workers (backed by Redis) handle bulk PDF rendering, bulk employee imports, and payroll computation; Cron jobs lock daily attendance at 23:59 and reset leave balances monthly. Socket.IO pushes real-time approval and processing alerts to dashboards.',
-          'Biometric devices cache punches locally when the office network drops, then dump days of backlog at once. The server accepts that burst into a fast staging table (returning HTTP 202 immediately) and a BullMQ worker processes it in micro-batches. An idempotency key (device + biometric id + timestamp) guarantees duplicate logs are dropped, never double-counted.',
-          'All timestamps are normalised to Asia/Kolkata (IST) at the data layer so a 9:00 AM punch is never mis-recorded as "late" because the AWS host clock runs on UTC.',
-        ],
+        body: ['Heavy work never blocks the request cycle. BullMQ workers (backed by Redis) handle bulk PDF rendering, bulk employee imports, and payroll computation; Cron jobs lock daily attendance at 23:59 and reset leave balances monthly. Socket.IO pushes real-time approval and processing alerts to dashboards.', 'Biometric devices cache punches locally when the office network drops, then dump days of backlog at once. The server accepts that burst into a fast staging table (returning HTTP 202 immediately) and a BullMQ worker processes it in micro-batches. An idempotency key (device + biometric id + timestamp) guarantees duplicate logs are dropped, never double-counted.', 'All timestamps are normalised to Asia/Kolkata (IST) at the data layer so a 9:00 AM punch is never mis-recorded as "late" because the AWS host clock runs on UTC.'],
       },
       {
         title: 'Delivery & infrastructure',
-        body: [
-          'A 10-person squad (3 backend, 5 frontend, 1 DevOps, 1 QA/PM) delivered the platform over 18 months on 2-week Agile sprints with mandatory peer review.',
-          'Runs on AWS EC2 with PM2 clustering (multi-core utilisation + zero-downtime reloads), AWS S3 for encrypted documents (AES-256 at rest, time-limited presigned URLs for access), and GitHub Actions for CI/CD — linting, tests, automated Sequelize migrations, and deployment.',
-        ],
+        body: ['A 10-person squad (3 backend, 5 frontend, 1 DevOps, 1 QA/PM) delivered the platform over 18 months on 2-week Agile sprints with mandatory peer review.', 'Runs on AWS EC2 with PM2 clustering (multi-core utilisation + zero-downtime reloads), AWS S3 for encrypted documents (AES-256 at rest, time-limited presigned URLs for access), and GitHub Actions for CI/CD — linting, tests, automated Sequelize migrations, and deployment.'],
       },
     ],
   },
@@ -367,31 +510,19 @@ export const projects = [
     docs: [
       {
         title: 'Multi-tenancy & RBAC hierarchy',
-        body: [
-          'MediaWall is a single instance serving many customers. It uses a shared-collection strategy: every document is stamped with a tenantId/resellerId, and backend query middleware automatically appends that scope to every database operation — so one tenant can never read another\'s data.',
-          'Permissions follow a four-tier hierarchy. The Super Admin owns the platform and sets global packages. A Reseller is a white-label partner who buys a resource pool (storage, concurrent streams) and resells it under their own brand. The Tenant Admin runs a client business; Managers/Operators do daily work (upload, schedule, stream) but can\'t touch billing or users.',
-        ],
+        body: ['MediaWall is a single instance serving many customers. It uses a shared-collection strategy: every document is stamped with a tenantId/resellerId, and backend query middleware automatically appends that scope to every database operation — so one tenant can never read another\'s data.', 'Permissions follow a four-tier hierarchy. The Super Admin owns the platform and sets global packages. A Reseller is a white-label partner who buys a resource pool (storage, concurrent streams) and resells it under their own brand. The Tenant Admin runs a client business; Managers/Operators do daily work (upload, schedule, stream) but can\'t touch billing or users.'],
       },
       {
         title: 'Timezone-locked scheduling & catch-up',
-        body: [
-          'A campaign scheduled for "9:00 AM Monday" is stored as a UTC timestamp plus an explicit timezone string (e.g. Asia/Kolkata). Instead of polling the DB every second, the system queues a BullMQ delayed job in Redis that fires exactly when the timestamp hits.',
-          'If a server is down when a job should fire, that campaign is missed. On every startup the app runs a Batch Aggregator: it scans for PENDING campaigns whose scheduled time has already passed and re-injects them at the front of the queue with max priority — the platform self-heals after an outage.',
-        ],
+        body: ['A campaign scheduled for "9:00 AM Monday" is stored as a UTC timestamp plus an explicit timezone string (e.g. Asia/Kolkata). Instead of polling the DB every second, the system queues a BullMQ delayed job in Redis that fires exactly when the timestamp hits.', 'If a server is down when a job should fire, that campaign is missed. On every startup the app runs a Batch Aggregator: it scans for PENDING campaigns whose scheduled time has already passed and re-injects them at the front of the queue with max priority — the platform self-heals after an outage.'],
       },
       {
         title: 'OAuth2 live-streaming orchestration',
-        body: [
-          'MediaWall orchestrates rather than hosts video. The user authorises YouTube/Facebook; the backend exchanges the returned auth code for an access token (short-lived) and refresh token (long-lived), both encrypted with AES-256-GCM before storage — unreadable even if the database is breached.',
-          'On "go live", the backend uses the stored tokens to create a live broadcast on the platform, which returns an RTMP ingest URL and stream key. Those are handed to the streaming engine (e.g. FFmpeg/media server), which encodes and pushes the feed to the platform\'s ingest point.',
-        ],
+        body: ['MediaWall orchestrates rather than hosts video. The user authorises YouTube/Facebook; the backend exchanges the returned auth code for an access token (short-lived) and refresh token (long-lived), both encrypted with AES-256-GCM before storage — unreadable even if the database is breached.', 'On "go live", the backend uses the stored tokens to create a live broadcast on the platform, which returns an RTMP ingest URL and stream key. Those are handed to the streaming engine (e.g. FFmpeg/media server), which encodes and pushes the feed to the platform\'s ingest point.'],
       },
       {
         title: 'Idempotent webhooks & real-time sync',
-        body: [
-          'Razorpay webhooks are verified by recomputing an HMAC-SHA256 of the raw body and comparing it to the X-Razorpay-Signature header — fake "payment success" calls are rejected. To handle guaranteed re-delivery, a Redis SETNX guard on the unique event id ensures each event is processed exactly once; duplicates return 200 OK and skip the business logic.',
-          'Because background workers and web servers are separate processes, stream-health changes propagate through Redis Pub/Sub: a worker publishes an event, every Express node subscribed to the channel receives it, and the node holding the user\'s Socket.IO connection pushes an instant "Stream Disconnected" alert — no polling.',
-        ],
+        body: ['Razorpay webhooks are verified by recomputing an HMAC-SHA256 of the raw body and comparing it to the X-Razorpay-Signature header — fake "payment success" calls are rejected. To handle guaranteed re-delivery, a Redis SETNX guard on the unique event id ensures each event is processed exactly once; duplicates return 200 OK and skip the business logic.', 'Because background workers and web servers are separate processes, stream-health changes propagate through Redis Pub/Sub: a worker publishes an event, every Express node subscribed to the channel receives it, and the node holding the user\'s Socket.IO connection pushes an instant "Stream Disconnected" alert — no polling.'],
       },
     ],
   },
@@ -450,16 +581,11 @@ export const projects = [
     docs: [
       {
         title: 'What it does',
-        body: [
-          'IWAI InGate/OutGate monitors vehicles entering and leaving a controlled facility (built for the Inland Waterways context). Operators scan a QR code at the gate; the system records a timestamped entry or exit and reflects it live on every connected dashboard.',
-        ],
+        body: ['IWAI InGate/OutGate monitors vehicles entering and leaving a controlled facility (built for the Inland Waterways context). Operators scan a QR code at the gate; the system records a timestamped entry or exit and reflects it live on every connected dashboard.'],
       },
       {
         title: 'Why MQTT + Redis Pub/Sub',
-        body: [
-          'Gate hardware is a natural fit for MQTT — a lightweight publish/subscribe protocol designed for unreliable field networks. Scan events are published to the broker and consumed by the Node.js API, which decouples the hardware from the application.',
-          'For the operator UI, Redis Pub/Sub fans a processed event out to all subscribed Electron clients simultaneously, so a vehicle scanned at one gate appears on every dashboard without polling. PostgreSQL holds the durable, queryable audit trail.',
-        ],
+        body: ['Gate hardware is a natural fit for MQTT — a lightweight publish/subscribe protocol designed for unreliable field networks. Scan events are published to the broker and consumed by the Node.js API, which decouples the hardware from the application.', 'For the operator UI, Redis Pub/Sub fans a processed event out to all subscribed Electron clients simultaneously, so a vehicle scanned at one gate appears on every dashboard without polling. PostgreSQL holds the durable, queryable audit trail.'],
       },
     ],
   },
@@ -471,74 +597,63 @@ export const projects = [
     slug: 'investiq',
     title: 'InvestIQ',
     kind: 'personal',
-    tagline: 'Real-Time Investment Analytics & Portfolio Intelligence',
+    tagline: 'Investment App for Indian College Students',
     role: 'Solo build',
     summary:
-      'A portfolio-analytics platform that ingests live market data, tracks multi-asset portfolios, computes risk/return analytics, and fires real-time price & threshold alerts. Built around an event-driven core: streaming quotes flow through Redis, heavy analytics run on BullMQ workers, and dashboards update live over WebSockets.',
-    stack: ['Java','springboot', 'python', 'TypeScript', 'PostgreSQL', 'Redis Streams', 'BullMQ', 'Socket.IO', 'Market Data API'],
+      'A beginner-friendly investing app built for Indian college students — portfolio tracking, plain-language investment insights, and personalized fund recommendations. A responsive Next.js/React frontend sits over a polyglot microservices monorepo: Java Spring Boot owns the core financial and transaction services, while Python FastAPI powers the AI risk-scoring and recommendation layer.',
+    stack: ['Next.js', 'React', 'TypeScript', 'Java', 'Spring Boot', 'Python', 'FastAPI', 'PostgreSQL', 'Microservices'],
     highlights: [
-      'Real-time quote ingestion via Redis Streams with consumer groups for reliable, replayable processing.',
-      'Portfolio engine computes holdings valuation, P&L, allocation, and risk metrics (volatility, Sharpe, max drawdown).',
-      'Rule-based alert engine — price targets, % moves, and threshold breaches pushed live over WebSockets.',
-      'Time-series storage with rollups for fast historical charts; heavy back-tests offloaded to BullMQ workers.',
-      'Clean layered architecture with JWT auth and per-user data isolation.',
+      'Built a responsive Next.js/React frontend for portfolio tracking and investment insights, with type-safe API integration in TypeScript.',
+      'Architected a monorepo with Java Spring Boot microservices for core financial/transaction services and Python FastAPI services for the AI/recommendation layer.',
+      'Designed and deployed real-time automated risk scoring and a personalized fund-recommendation layer using Python FastAPI services.',
+      'Separated concerns across services so the financial core and the AI layer scale and deploy independently.',
     ],
     metrics: [
-      { value: 'Real-time', label: 'Live quotes & alerts' },
-      { value: 'Multi-asset', label: 'Equity · ETF · crypto' },
-      { value: 'Event-driven', label: 'Streams + workers' },
+      { value: 'Monorepo', label: 'Microservices' },
+      { value: 'Polyglot', label: 'Node · Java · Python' },
+      { value: 'Real-time', label: 'Risk scoring' },
     ],
     architecture: {
-      name: 'Event-Driven Analytics Pipeline',
+      name: 'Polyglot Microservices Monorepo',
       nodes: [
-        { id: 'market', label: 'Market Data API', sub: 'live quotes', x: 30, y: 150, accent: 'blue' },
-        { id: 'ingest', label: 'Ingest Service', sub: 'normalize', x: 220, y: 150, accent: 'cyan' },
-        { id: 'stream', label: 'Redis Streams', sub: 'consumer groups', x: 410, y: 150, accent: 'red' },
-        { id: 'engine', label: 'Analytics Engine', sub: 'valuation · risk', x: 600, y: 150, accent: 'purple' },
-        { id: 'alerts', label: 'Alert Engine', sub: 'rules → push', x: 600, y: 55, accent: 'cyan' },
-        { id: 'db', label: 'PostgreSQL', sub: 'positions · rollups', x: 600, y: 250, accent: 'green' },
-        { id: 'ws', label: 'Socket.IO', sub: 'live dashboard', x: 790, y: 55, accent: 'blue' },
+        { id: 'web', label: 'Next.js / React', sub: 'portfolio UI', x: 30, y: 150, accent: 'blue' },
+        { id: 'gw', label: 'API Gateway', sub: 'TS · auth', x: 220, y: 150, accent: 'cyan' },
+        { id: 'fin', label: 'Spring Boot', sub: 'financial / txns', x: 420, y: 60, accent: 'green' },
+        { id: 'ai', label: 'FastAPI', sub: 'risk · recommend', x: 420, y: 240, accent: 'purple' },
+        { id: 'db', label: 'PostgreSQL', sub: 'accounts · holdings', x: 620, y: 60, accent: 'green' },
+        { id: 'ml', label: 'Risk Engine', sub: 'scoring models', x: 620, y: 240, accent: 'purple' },
       ],
       edges: [
-        { from: 'market', to: 'ingest', animated: true },
-        { from: 'ingest', to: 'stream', animated: true },
-        { from: 'stream', to: 'engine', animated: true },
-        { from: 'engine', to: 'db', animated: true },
-        { from: 'engine', to: 'alerts', animated: true, dashed: true },
-        { from: 'alerts', to: 'ws', animated: true, dashed: true },
+        { from: 'web', to: 'gw', animated: true },
+        { from: 'gw', to: 'fin', animated: true },
+        { from: 'gw', to: 'ai', animated: true },
+        { from: 'fin', to: 'db', animated: true },
+        { from: 'ai', to: 'ml', animated: true, dashed: true },
+        { from: 'ai', to: 'db', animated: true, dashed: true },
       ],
     },
     journey: {
-      title: 'From signup to a live, alerting portfolio',
+      title: 'From signup to a personalized recommendation',
       stages: [
-        { phase: 'Sign up', title: 'Create account', desc: 'User registers; JWT-secured, per-user isolated workspace.', accent: 'blue' },
-        { phase: 'Connect', title: 'Add holdings', desc: 'Import or enter positions across equities, ETFs, and crypto.', accent: 'cyan' },
-        { phase: 'Stream', title: 'Live valuation', desc: 'Market quotes stream in; portfolio value and P&L update in real time.', accent: 'purple' },
-        { phase: 'Analyze', title: 'Risk & allocation', desc: 'Engine computes volatility, Sharpe, drawdown, and allocation breakdowns.', accent: 'green' },
-        { phase: 'Alert', title: 'Set rules', desc: 'Define price targets and % move triggers; alerts fire instantly when hit.', accent: 'red' },
-        { phase: 'Review', title: 'Dashboards & history', desc: 'Interactive charts backed by time-series rollups; run back-tests on demand.', accent: 'blue' },
+        { phase: 'Sign up', title: 'Create account', desc: 'Student registers through the Next.js app; auth handled at the gateway.', accent: 'blue' },
+        { phase: 'Track', title: 'Add a portfolio', desc: 'Enter holdings; the Spring Boot financial service records accounts and transactions.', accent: 'cyan' },
+        { phase: 'Learn', title: 'Get insights', desc: 'Plain-language insights explain performance in terms a beginner understands.', accent: 'green' },
+        { phase: 'Score', title: 'Risk scoring', desc: 'FastAPI scores portfolio risk in real time from the holdings and market signals.', accent: 'purple' },
+        { phase: 'Recommend', title: 'Suggest funds', desc: 'The recommendation layer suggests funds matched to the student\'s risk profile.', accent: 'red' },
       ],
     },
     docs: [
       {
         title: 'What it does',
-        body: [
-          'InvestIQ gives retail investors an institutional-style view of their portfolio. It tracks multi-asset holdings, values them against live market data, and surfaces the risk and performance metrics that actually matter — not just a number that goes up and down.',
-          'The headline features are: live portfolio valuation and P&L, risk analytics (volatility, Sharpe ratio, maximum drawdown), allocation breakdowns by asset class/sector, and a configurable alert engine for price and percentage-move triggers.',
-        ],
+        body: ['InvestIQ is an investing app aimed at Indian college students taking their first steps into the market. Instead of an intimidating trading terminal, it focuses on tracking a portfolio, explaining performance in plain language, and recommending funds that fit the user — so a beginner can start with confidence.', 'The headline surfaces are portfolio tracking, beginner-friendly investment insights, automated risk scoring, and personalized fund recommendations.'],
       },
       {
-        title: 'Event-driven architecture',
-        body: [
-          'Market data is high-volume and never stops, so InvestIQ is built around streams rather than request/response. An ingest service normalises incoming quotes and writes them to Redis Streams; consumer groups let multiple workers process the same stream reliably, with replay if a worker crashes.',
-          'The analytics engine consumes those events to recompute affected portfolios, persists positions and time-series rollups to PostgreSQL for fast historical charts, and emits alert candidates. The alert engine evaluates user rules and pushes matches to the browser over Socket.IO — so a price target firing feels instant. Expensive jobs like back-tests run on BullMQ workers off the hot path.',
-        ],
+        title: 'Polyglot microservices monorepo',
+        body: ['The codebase is a single monorepo split into independently deployable services. A responsive Next.js/React frontend (TypeScript end to end) talks to an API gateway, which routes to the right backend service.', 'Java Spring Boot owns the core financial domain — accounts, holdings, and transactions — where correctness and strong typing matter most. Python FastAPI powers the AI layer: real-time risk scoring and the fund-recommendation engine, where the Python data/ML ecosystem is the natural fit. Keeping these in separate services lets the financial core and the AI layer evolve, scale, and deploy on their own.'],
       },
       {
         title: 'Why it is on this portfolio',
-        body: [
-          'InvestIQ is a personal project that demonstrates the same backend patterns I use professionally — event-driven processing, Redis-backed streaming and queues, real-time WebSocket delivery, and clean layered architecture — applied to a domain (fintech) with hard correctness and latency requirements.',
-        ],
+        body: ['InvestIQ shows full-stack range in one project: a polished React/Next.js frontend, a strongly-typed Java service for the money-handling core, and a Python service for the AI/recommendation layer — all wired together as a clean microservices monorepo.'],
       },
     ],
   },
@@ -605,16 +720,11 @@ export const projects = [
     docs: [
       {
         title: 'The problem',
-        body: [
-          'Every SaaS API needs to protect itself from abuse and noisy neighbours, but rate limiting done in process memory breaks the moment you run more than one server instance — each node has its own counters. RateGuard centralises that state in Redis so limits hold across the whole fleet.',
-        ],
+        body: ['Every SaaS API needs to protect itself from abuse and noisy neighbours, but rate limiting done in process memory breaks the moment you run more than one server instance — each node has its own counters. RateGuard centralises that state in Redis so limits hold across the whole fleet.'],
       },
       {
         title: 'How it works',
-        body: [
-          'RateGuard sits as Express middleware in front of a protected service. For each request it derives a key (tenant, user, or route) and runs an atomic Redis Lua script implementing either a token-bucket or sliding-window counter. Because the check-and-decrement happens in a single Lua call, there are no race conditions even under heavy concurrency, and the per-request cost stays O(1).',
-          'Quotas are configurable per tenant and per route and hot-reload without a restart. Allowed and throttled traffic is exported as Prometheus-style metrics so you can see exactly who is hitting limits.',
-        ],
+        body: ['RateGuard sits as Express middleware in front of a protected service. For each request it derives a key (tenant, user, or route) and runs an atomic Redis Lua script implementing either a token-bucket or sliding-window counter. Because the check-and-decrement happens in a single Lua call, there are no race conditions even under heavy concurrency, and the per-request cost stays O(1).', 'Quotas are configurable per tenant and per route and hot-reload without a restart. Allowed and throttled traffic is exported as Prometheus-style metrics so you can see exactly who is hitting limits.'],
       },
     ],
   },
@@ -671,22 +781,17 @@ export const projects = [
     docs: [
       {
         title: 'What it demonstrates',
-        body: [
-          'EventPulse is a compact, production-shaped take on real-time analytics. It shows how to absorb a firehose of events without losing data, compute useful aggregates continuously, and surface them live — the same shape as the event-driven systems behind dashboards, monitoring, and product analytics.',
-        ],
+        body: ['EventPulse is a compact, production-shaped take on real-time analytics. It shows how to absorb a firehose of events without losing data, compute useful aggregates continuously, and surface them live — the same shape as the event-driven systems behind dashboards, monitoring, and product analytics.'],
       },
       {
         title: 'How it works',
-        body: [
-          'Events are appended to Redis Streams. Consumer groups let a pool of workers share the load with at-least-once delivery and crash recovery via stored offsets. Workers maintain windowed aggregates (counts, rates) and periodically flush them to PostgreSQL for durable history, while pushing the latest numbers to connected dashboards over Socket.IO.',
-          'The workers are backpressure-aware and horizontally scalable: add more workers to the consumer group and throughput rises without code changes.',
-        ],
+        body: ['Events are appended to Redis Streams. Consumer groups let a pool of workers share the load with at-least-once delivery and crash recovery via stored offsets. Workers maintain windowed aggregates (counts, rates) and periodically flush them to PostgreSQL for durable history, while pushing the latest numbers to connected dashboards over Socket.IO.', 'The workers are backpressure-aware and horizontally scalable: add more workers to the consumer group and throughput rises without code changes.'],
       },
     ],
   },
 ];
 
-export const featuredSlugs = ['emplaihrms', 'mediawall', 'investiq'];
+export const featuredSlugs = ['emplaihrms', 'mediawall', 'iwai-gate'];
 
 export function getProject(slug) {
   return projects.find((p) => p.slug === slug);

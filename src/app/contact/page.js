@@ -1,5 +1,5 @@
 import Footer from '../../components/Footer';
-import { FaLinkedin, FaGithub, FaNpm, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 import { profile } from '../../data/portfolio';
 import styles from './contact.module.css';
 
@@ -16,8 +16,8 @@ export default function ContactPage() {
           <span className="eyebrow">Contact</span>
           <h1 className="section-title">Let&apos;s build something</h1>
           <p className="section-sub">
-            Open to backend and senior engineering roles. The fastest way to reach me is email or
-            LinkedIn.
+            Open to backend and senior engineering roles. The fastest way to reach me
+            is email or LinkedIn.
           </p>
 
           <div className={styles.grid}>
@@ -28,15 +28,18 @@ export default function ContactPage() {
                 <span>{profile.email}</span>
               </div>
             </a>
-            <a href={`tel:${profile.phone.replace(/\s/g, '')}`} className={`card ${styles.item}`}>
-              <FaPhone className={styles.icon} />
+            <a
+              href={`tel:${profile.phone.replace(/\s/g, '')}`}
+              className={`card ${styles.item}`}
+            >
+              <span className={styles.icon}>📞</span>
               <div>
                 <strong>Phone</strong>
                 <span>{profile.phone}</span>
               </div>
             </a>
             <div className={`card ${styles.item}`}>
-              <FaMapMarkerAlt className={styles.icon} />
+              <span className={styles.icon}>📍</span>
               <div>
                 <strong>Location</strong>
                 <span>{profile.location}</span>
@@ -64,18 +67,6 @@ export default function ContactPage() {
               <div>
                 <strong>GitHub</strong>
                 <span>See my code</span>
-              </div>
-            </a>
-            <a
-              href={profile.socials.npm}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`card ${styles.item}`}
-            >
-              <FaNpm className={styles.icon} />
-              <div>
-                <strong>npm</strong>
-                <span>Published packages</span>
               </div>
             </a>
           </div>

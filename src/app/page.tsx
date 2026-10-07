@@ -2,18 +2,50 @@ import ProfileSection from '../components/ProfileSection';
 import Footer from '../components/Footer';
 import ProjectCard from '../components/ProjectCard';
 import SkillsShowcase from '../components/SkillsShowcase';
+import EngineeringDecisions from '../components/EngineeringDecisions';
+import ArchitectureLab from '../components/ArchitectureLab';
 import { projects, featuredSlugs } from '../data/portfolio';
+
+export const metadata = {
+  title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+  description:
+    'Senior Node.js Backend Engineer with 4.6+ years building production SaaS — multi-tenant architecture, REST APIs, Redis, BullMQ, AWS, Docker.',
+  keywords: [
+    'Senior Node.js Backend Engineer',
+    'Backend Engineer',
+    'Hyderabad',
+    'Node.js',
+    'Multi-tenant SaaS',
+    'REST APIs',
+    'Redis',
+    'BullMQ',
+    'AWS',
+    'Kudurupaka Upender',
+  ],
+  openGraph: {
+    title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+    description:
+      '4.6+ years building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+    description:
+      '4.6+ years building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
+  },
+};
 
 export default function HomePage() {
   const featured = featuredSlugs
-    .map((slug) => projects.find((p) => p.slug === slug))
-    .filter(Boolean) as typeof projects;
+    .map((slug) => projects.find((p) => p.slug === slug)!)
+    .filter(Boolean);
 
   return (
     <div>
       <ProfileSection />
 
-      <section className="section">
+      <section className="section" style={{ borderTop: '1px solid var(--border-soft)' }}>
         <div className="container">
           <span className="eyebrow">Selected Work</span>
           <h2 className="section-title">Featured Projects</h2>
@@ -31,6 +63,28 @@ export default function HomePage() {
               See all projects →
             </a>
           </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ borderTop: '1px solid var(--border-soft)' }}>
+        <div className="container">
+          <span className="eyebrow">Thinking</span>
+          <h2 className="section-title">Engineering Decisions</h2>
+          <p className="section-sub">
+            The technical choices behind my systems — problem, decision, trade-off.
+          </p>
+          <EngineeringDecisions />
+        </div>
+      </section>
+
+      <section className="section" style={{ borderTop: '1px solid var(--border-soft)' }}>
+        <div className="container">
+          <span className="eyebrow">System Design</span>
+          <h2 className="section-title">Architecture Lab</h2>
+          <p className="section-sub">
+            How I would design common backend systems — exercises, not production projects.
+          </p>
+          <ArchitectureLab />
         </div>
       </section>
 

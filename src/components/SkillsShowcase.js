@@ -3,8 +3,11 @@
 import {
   SiNodedotjs,
   SiExpress,
+  SiReact,
+  SiNextdotjs,
   SiTypescript,
   SiJavascript,
+  SiPython,
   SiPostgresql,
   SiMysql,
   SiMongodb,
@@ -21,16 +24,20 @@ import {
   SiLinux,
   SiSpringboot,
 } from 'react-icons/si';
-import { FaAws, FaLayerGroup, FaServer, FaCode } from 'react-icons/fa';
+import { FaAws, FaJava, FaLayerGroup, FaServer, FaCode } from 'react-icons/fa';
 import { coreSkills, skills } from '../data/portfolio';
 import styles from '../styles/Skills.module.css';
 
 // name -> { icon, color }
 const ICONS = {
   'Node.js': { icon: SiNodedotjs, color: '#5fa04e' },
-  'Express.js': { icon: SiExpress, color: '#cbd5e1' },
+  'Express.js': { icon: SiExpress, color: '#475569' },
+  React: { icon: SiReact, color: '#0aa3c2' },
+  'Next.js': { icon: SiNextdotjs, color: '#0f1729' },
   TypeScript: { icon: SiTypescript, color: '#3178c6' },
-  JavaScript: { icon: SiJavascript, color: '#f7df1e' },
+  JavaScript: { icon: SiJavascript, color: '#d9b800' },
+  Java: { icon: FaJava, color: '#e76f00' },
+  Python: { icon: SiPython, color: '#3776ab' },
   PostgreSQL: { icon: SiPostgresql, color: '#4169e1' },
   MySQL: { icon: SiMysql, color: '#00758f' },
   MongoDB: { icon: SiMongodb, color: '#47a248' },

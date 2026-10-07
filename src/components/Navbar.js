@@ -10,14 +10,13 @@ const LINKS = [
   { href: '/about', label: 'About' },
   { href: '/projects', label: 'Projects' },
   { href: '/contact', label: 'Contact' },
-  { href: '/blog', label: 'Blog' },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <nav className={styles.navbar}>
+    <nav className={styles.navbar} aria-label="Main navigation">
       <div className={styles.inner}>
         <Link href="/" className={styles.brand}>
           <span className={styles.brandDot} />
@@ -27,7 +26,9 @@ export default function Navbar() {
         <div className={styles.navItems}>
           {LINKS.map((link) => {
             const active =
-              link.href === '/' ? pathname === '/' : pathname.startsWith(link.href);
+              link.href === '/'
+                ? pathname === '/'
+                : pathname.startsWith(link.href);
             return (
               <Link
                 key={link.href}

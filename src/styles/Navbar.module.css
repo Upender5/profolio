@@ -2,7 +2,7 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(10, 14, 26, 0.8);
+  background: rgba(246, 248, 252, 0.8);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-soft);
 }
@@ -56,11 +56,11 @@
 }
 .navLink:hover {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(15, 23, 41, 0.05);
 }
 .active {
   color: var(--cyan);
-  background: rgba(0, 210, 255, 0.08);
+  background: rgba(10, 159, 191, 0.1);
 }
 
 @media (max-width: 560px) {

@@ -34,6 +34,24 @@
   flex-grow: 1;
 }
 
+.flow {
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.6rem;
+  background: var(--bg-2);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+}
+.flow svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.flowLabel {
+  font-family: var(--mono);
+  font-size: 8.5px;
+  fill: var(--faint);
+}
+
 .stack {
   margin-bottom: 0.9rem;
 }
