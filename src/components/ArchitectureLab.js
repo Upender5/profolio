@@ -5,12 +5,12 @@ export default function ArchitectureLab() {
   return (
     <section className="section" style={{ borderTop: '1px solid var(--border-soft)' }}>
       <div className="container">
-        <span className="eyebrow">System Design</span>
+        {/* <span className="eyebrow">System Design</span>
         <h2 className="section-title">Architecture Lab</h2>
         <p className="section-sub">
           How I would design common backend systems — requirement → architecture → trade-offs.
           These are design exercises, not production projects.
-        </p>
+        </p> */}
 
         <div className={styles.grid}>
           {architectureLab.map((lab) => (
