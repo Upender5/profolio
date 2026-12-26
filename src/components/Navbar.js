@@ -7,8 +7,10 @@ import { profile } from '../data/portfolio';
 
 const LINKS = [
   { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
+  { href: '/about', label: 'Experience' },
   { href: '/projects', label: 'Projects' },
+  { href: '/lab', label: 'Lab' },
+  { href: '/series', label: 'Series' },
   { href: '/contact', label: 'Contact' },
 ];
 
@@ -20,8 +22,7 @@ export default function Navbar() {
       <div className={styles.inner}>
         <Link href="/" className={styles.brand}>
           <span className={styles.brandDot} />
-          {profile.shortName}
-          <span className={styles.brandSuffix}>.dev</span>
+          <span>{profile.shortName}<span className={styles.brandSuffix}>.dev</span></span>
         </Link>
         <div className={styles.navItems}>
           {LINKS.map((link) => {

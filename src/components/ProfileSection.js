@@ -11,7 +11,7 @@ export default function ProfileSection() {
             <img src="/upender.jpg" alt={profile.name} className={styles.avatar} />
             <span className={styles.available}>
               <span className={styles.availableDot} />
-              Available for work
+              Immediate joiner
             </span>
           </div>
           <span className="eyebrow">{profile.tagline}</span>
@@ -22,12 +22,14 @@ export default function ProfileSection() {
             </span>
           </h1>
           <p className={styles.role}>{profile.title}</p>
+          <p className={styles.summary} style={{fontSize:".86rem",fontWeight:600,marginBottom:".85rem"}}>{profile.yearsExperience} experience · Hyderabad, India</p>
           <p className={styles.summary}>{profile.summary}</p>
 
           <div className={styles.actions}>
             <a href="/projects" className="btn btn-primary">
               View Projects
             </a>
+            <a href="mailto:kudurupakaupender157@gmail.com?subject=CV%20request" className="btn btn-ghost">Request CV</a>
             <a href="/contact" className="btn btn-ghost">
               Get in touch
             </a>
@@ -102,10 +104,10 @@ export default function ProfileSection() {
                 </g>
               ))}
               {[
-                { x: 20, y: 20, label: 'Next.js / React', sub: 'browser', c: 'var(--blue)' },
+                { x: 20, y: 20, label: 'React', sub: 'browser', c: 'var(--blue)' },
                 { x: 20, y: 95, label: 'Express API', sub: 'JWT · RBAC', c: 'var(--cyan)' },
                 { x: 20, y: 170, label: 'Service Layer', sub: 'business logic', c: 'var(--purple)' },
-                { x: 20, y: 245, label: 'Repository', sub: 'Sequelize · Prisma', c: 'var(--purple)' },
+                { x: 20, y: 245, label: 'Repository', sub: 'Database access', c: 'var(--purple)' },
                 { x: 230, y: 132, label: 'Redis · BullMQ', sub: 'cache · jobs', c: 'var(--red)' },
                 { x: 230, y: 245, label: 'PostgreSQL', sub: 'persisted data', c: 'var(--green)' },
               ].map((n, i) => (

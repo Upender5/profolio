@@ -1,0 +1,28 @@
+.lab{display:grid;grid-template-columns:220px minmax(0,1fr);gap:1rem;align-items:start}
+.tabs{display:grid;gap:.5rem}
+.tabs button{padding:1rem;border-radius:12px;text-align:left;background:var(--surface);border:1px solid var(--border);color:var(--text);cursor:pointer;font:inherit}
+.tabs strong,.tabs small{display:block}
+.tabs small{font-size:.76rem;color:var(--muted);margin-top:.25rem}
+.tabs .selected{border-color:var(--cyan);background:rgba(85,223,211,.09)}
+.panel{border:1px solid var(--border);border-radius:16px;padding:1.5rem;background:var(--surface);min-width:0}
+.heading{display:flex;justify-content:space-between;gap:.6rem;align-items:center;margin-bottom:1rem}
+.heading h2{margin:0;font-size:1.7rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:0 0 1.5rem}
+.stats div{padding:1rem;background:var(--bg-2);border:1px solid var(--border);border-radius:10px;display:grid;gap:.4rem}
+.stats small{color:var(--muted);font-size:.75rem}
+.stats strong{color:var(--cyan);font-size:clamp(1rem,2.5vw,1.6rem);overflow-wrap:anywhere}
+.panel p{color:var(--muted)}
+.path,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:1rem 0}
+.path span{border:1px solid var(--border);background:var(--bg-2);padding:.5rem;border-radius:6px;font:12px var(--mono)}
+.action{background:#172b3a;border:1px solid #37606a;color:var(--text);border-radius:8px;padding:.65rem .9rem;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.action:hover:not(:disabled){border-color:var(--cyan);color:var(--cyan)}
+.action:disabled{opacity:.4;cursor:not-allowed}
+.console,.code{background:#070c14;border:1px solid var(--border);padding:1rem;border-radius:10px;font:12px/1.6 var(--mono);overflow:auto}
+.console{margin-top:1.5rem;min-height:101px}
+.console strong{color:var(--faint);text-transform:uppercase;letter-spacing:.07em}
+.console p{margin:.45rem 0;overflow-wrap:anywhere}
+.console span,.tokenOn{color:var(--cyan)}
+.tokenOff{color:var(--faint)}
+.bucket{display:flex;gap:.5rem;font-size:2rem}
+.help{font-size:.83rem}
+@media(max-width:740px){.lab{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{padding:.7rem}.panel{padding:1rem}.stats div{padding:.6rem}.heading{align-items:flex-start}.heading .eyebrow{font-size:.65rem}}

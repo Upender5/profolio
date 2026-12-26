@@ -4,6 +4,8 @@
 // Renders nodes (Controller/Service/Repository/etc.) and animated edges with
 // "data packets" flowing along the connections.
 
+import {useState} from 'react';
+
 const NODE_W = 150;
 const NODE_H = 58;
 
@@ -20,6 +22,7 @@ function center(node) {
 }
 
 export default function ArchitectureDiagram({ nodes = [], edges = [], title }) {
+  const [selected,setSelected] = useState(null);
   const map = Object.fromEntries(nodes.map((n) => [n.id, n]));
 
   // Compute bounds for the viewBox.
@@ -40,7 +43,7 @@ export default function ArchitectureDiagram({ nodes = [], edges = [], title }) {
           {title}
         </figcaption>
       )}
-      <svg viewBox={`0 0 ${maxX} ${maxY}`} xmlns="http://www.w3.org/2000/svg" role="img">
+      <svg aria-label="Interactive system architecture; select a component to see connections" viewBox={`0 0 ${maxX} ${maxY}`} xmlns="http://www.w3.org/2000/svg" role="img">
         {/* edges first so nodes paint over the endpoints */}
         {edges.map((e, i) => {
           const a = map[e.from];
@@ -83,7 +86,7 @@ export default function ArchitectureDiagram({ nodes = [], edges = [], title }) {
         {nodes.map((n) => {
           const color = ACCENTS[n.accent] || 'var(--cyan)';
           return (
-            <g key={n.id}>
+            <g key={n.id} role="button" tabIndex={0} aria-label={n.label + (n.sub ? ": " + n.sub : "")} aria-pressed={selected===n.id} onClick={()=>setSelected(n.id)} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setSelected(n.id)}}} style={{cursor:"pointer"}}>
               <rect
                 x={n.x}
                 y={n.y}
@@ -92,7 +95,7 @@ export default function ArchitectureDiagram({ nodes = [], edges = [], title }) {
                 rx="11"
                 fill="var(--surface)"
                 stroke={color}
-                strokeWidth="1.5"
+                strokeWidth={selected===n.id ? 3 : 1.5}
               />
               <rect x={n.x} y={n.y} width="4" height={NODE_H} rx="2" fill={color} />
               <text className="node-label" x={n.x + 16} y={n.y + 24}>
@@ -107,6 +110,7 @@ export default function ArchitectureDiagram({ nodes = [], edges = [], title }) {
           );
         })}
       </svg>
+      <div style={{padding:".75rem",color:"var(--muted)",fontSize:".9rem"}} aria-live="polite">{selected && map[selected] ? <><strong style={{color:"var(--cyan)"}}>{map[selected].label}</strong> — {map[selected].sub || "System component"}<br/>Incoming: {edges.filter(e=>e.to===selected).map(e=>map[e.from]?.label).filter(Boolean).join(", ") || "None shown"}<br/>Outgoing: {edges.filter(e=>e.from===selected).map(e=>map[e.to]?.label).filter(Boolean).join(", ") || "None shown"}</> : "Select any component to inspect its role and connections."}</div>
     </figure>
   );
 }

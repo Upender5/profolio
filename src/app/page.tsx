@@ -1,3 +1,4 @@
+import PortfolioHighlights from '../components/PortfolioHighlights';
 import ProfileSection from '../components/ProfileSection';
 import Footer from '../components/Footer';
 import ProjectCard from '../components/ProjectCard';
@@ -7,11 +8,11 @@ import ArchitectureLab from '../components/ArchitectureLab';
 import { projects, featuredSlugs } from '../data/portfolio';
 
 export const metadata = {
-  title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+  title: 'Kudurupaka Upender · Backend & Full-Stack Engineer',
   description:
-    'Senior Node.js Backend Engineer with 4.6+ years building production SaaS — multi-tenant architecture, REST APIs, Redis, BullMQ, AWS, Docker.',
+    'Backend & Full-Stack Engineer with 4 years 6 months building production SaaS — multi-tenant architecture, REST APIs, Redis, BullMQ, AWS, Docker.',
   keywords: [
-    'Senior Node.js Backend Engineer',
+    'Backend & Full-Stack Engineer',
     'Backend Engineer',
     'Hyderabad',
     'Node.js',
@@ -23,16 +24,16 @@ export const metadata = {
     'Kudurupaka Upender',
   ],
   openGraph: {
-    title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+    title: 'Kudurupaka Upender · Backend & Full-Stack Engineer',
     description:
-      '4.6+ years building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
+      '4 years 6 months building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Kudurupaka Upender · Senior Node.js Backend Engineer',
+    title: 'Kudurupaka Upender · Backend & Full-Stack Engineer',
     description:
-      '4.6+ years building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
+      '4 years 6 months building production backend systems — multi-tenant SaaS, event-driven architecture, real-time pipelines on AWS.',
   },
 };
 
@@ -44,6 +45,7 @@ export default function HomePage() {
   return (
     <div>
       <ProfileSection />
+      <div className="container"><PortfolioHighlights /></div>
 
       <section className="section" style={{ borderTop: '1px solid var(--border-soft)' }}>
         <div className="container">
@@ -82,9 +84,10 @@ export default function HomePage() {
           <span className="eyebrow">System Design</span>
           <h2 className="section-title">Architecture Lab</h2>
           <p className="section-sub">
-            How I would design common backend systems — exercises, not production projects.
+            Explore system design exercises, then try the interactive simulations.
           </p>
           <ArchitectureLab />
+          <a style={{marginTop: '1.5rem'}} href="/lab" className="btn btn-primary">Open interactive Engineering Lab →</a>
         </div>
       </section>
 

@@ -16,10 +16,11 @@ export default function ContactPage() {
           <span className="eyebrow">Contact</span>
           <h1 className="section-title">Let&apos;s build something</h1>
           <p className="section-sub">
-            Open to backend and senior engineering roles. The fastest way to reach me
+            Available immediately for backend, full-stack and AI integration roles, as well as freelance API development. The fastest way to reach me
             is email or LinkedIn.
           </p>
 
+          <div style={{display:"flex",gap:".7rem",flexWrap:"wrap",marginBottom:"1.5rem"}}><a className="btn btn-primary" href="mailto:kudurupakaupender157@gmail.com?subject=CV%20request">Request CV</a><a className="btn btn-ghost" href="https://www.upwork.com/services/product/2135600375124637067" target="_blank" rel="noopener noreferrer">Freelance API bug fixes ↗</a></div>
           <div className={styles.grid}>
             <a href={profile.socials.email} className={`card ${styles.item}`}>
               <FaEnvelope className={styles.icon} />
