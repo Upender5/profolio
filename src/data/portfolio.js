@@ -64,6 +64,7 @@ export const skills = [
     category: 'Security',
     items: ['JWT', 'OAuth2', 'RBAC', 'HMAC-SHA256'],
   },
+  { category: 'Freelance development', items: ['Java', 'Spring Boot', 'React'] },
   { category: 'AI integration', items: ['Claude API', 'Custom agents', 'Ollama experiments'] },
   { category: 'Currently learning', items: ['Next.js (foundational)', 'GraphQL (foundational)', 'LLM evaluation'] },
   {
@@ -128,6 +129,18 @@ export const experience = [
     highlights: ['Completed backend development internship before transitioning into full-time employment.'],
   },
 ];
+
+export const freelanceExperience = {
+  role: 'Freelance Full-Stack Developer',
+  project: 'Digital Classroom',
+  period: 'Project-based freelance work',
+  stack: ['Java', 'Spring Boot', 'React.js'],
+  highlights: [
+    'Built a school web application using a Java/Spring Boot backend and React.js frontend.',
+    'Implemented role-specific dashboards, class management, assignments, submissions and attendance workflows.',
+    'Delivered backend and frontend functionality for classroom management.'
+  ],
+};
 
 export const education = [
   {
@@ -346,6 +359,19 @@ export const architectureLab = [
 // ---------------------------------------------------------------------------
 
 export const projects = [
+  {
+    slug: 'digital-classroom',
+    title: 'Digital Classroom',
+    kind: 'freelance',
+    status: 'Freelance project',
+    tagline: 'School management and digital classroom application',
+    role: 'Freelance Full-Stack Developer',
+    summary: 'A school web application built with Java, Spring Boot and React.js, supporting role-specific dashboards, class management, assignments, submissions and attendance.',
+    stack: ['Java', 'Spring Boot', 'React.js'],
+    highlights: freelanceExperience.highlights,
+    docs: [{ title: 'Application scope', body: ['The application brings classroom activities into a role-specific web interface, including class management, assignment workflows and attendance. The frontend uses React.js and the backend uses Java with Spring Boot.'] }],
+  },
+
   // =========================================================================
   // 1. EmplaiHRMS
   // =========================================================================

@@ -1,5 +1,5 @@
 import Footer from '../../components/Footer';
-import { profile, experience, education } from '../../data/portfolio';
+import { profile, experience, education, freelanceExperience } from '../../data/portfolio';
 import styles from './about.module.css';
 
 export const metadata = {
@@ -42,10 +42,19 @@ export default function AboutPage() {
             ))}
           </div>
 
+          <h2 className={styles.h2}>Freelance Experience</h2>
+          <article className="card" style={{marginBottom: '2rem'}}>
+            <span className="chip tag-pro">{freelanceExperience.period}</span>
+            <h3 style={{marginTop: '.75rem'}}>{freelanceExperience.role} · {freelanceExperience.project}</h3>
+            <div>{freelanceExperience.stack.map(t => <span key={t} className="chip">{t}</span>)}</div>
+            <ul className={styles.tList}>{freelanceExperience.highlights.map(h => <li key={h}>{h}</li>)}</ul>
+            <a href="/projects/digital-classroom" className="btn btn-ghost">View Digital Classroom →</a>
+          </article>
+
           <h2 className={styles.h2}>Technical Skills</h2>
           <div className={styles.skills}>
             {/* Skills inline to avoid client component for static content */}
-            {['Backend', 'Databases', 'Caching', 'Frontend', 'Cloud', 'Security', 'Architecture', 'AI integration', 'Currently learning'].map(
+            {['Backend', 'Databases', 'Caching', 'Frontend', 'Cloud', 'Security', 'Architecture', 'Freelance development', 'AI integration', 'Currently learning'].map(
               (cat) => (
                 <div key={cat} className={styles.skillGroup}>
                   <h4>{cat}</h4>
@@ -89,6 +98,7 @@ function getSkillsForCategory(cat) {
     Cloud: ['AWS', 'Docker', 'CI/CD', 'PM2'],
     Security: ['JWT', 'OAuth2', 'RBAC', 'HMAC-SHA256'],
     Architecture: ['Microservices', 'Event-driven', 'Multi-tenant SaaS'],
+    'Freelance development': ['Java', 'Spring Boot', 'React.js'],
     'AI integration': ['Claude API', 'Custom agents', 'Ollama experiments'],
     'Currently learning': ['Next.js fundamentals', 'GraphQL fundamentals', 'LLM evaluation'],
   };

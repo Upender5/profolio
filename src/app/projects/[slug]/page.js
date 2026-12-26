@@ -42,7 +42,7 @@ export default async function ProjectDetail({ params }) {
           </Link>
 
           <div className={styles.headRow}>
-            <span className={`chip ${project.kind === 'professional' ? 'tag-pro' : 'tag-personal'}`}>
+            <span className={`chip ${project.kind !== 'personal' ? 'tag-pro' : 'tag-personal'}`}>
               {project.status || (project.kind === 'professional' ? 'Professional' : 'Personal')}
             </span>
             {project.live && (
