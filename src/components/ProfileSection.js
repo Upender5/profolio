@@ -22,6 +22,7 @@ export default function ProfileSection() {
             </span>
           </h1>
           <p className={styles.role}>{profile.title}</p>
+          <p className={styles.summary} style={{fontSize:".86rem",fontWeight:600,marginBottom:".85rem"}}>{profile.yearsExperience} experience · Hyderabad, India</p>
           <p className={styles.summary}>{profile.summary}</p>
 
           <div className={styles.actions}>

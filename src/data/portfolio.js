@@ -13,7 +13,7 @@ export const profile = {
   phone: '+91 7075306405',
   yearsExperience: '4 years 6 months',
   summary:
-    'I build reliable Node.js APIs, multi-tenant SaaS, payment integrations and real-time workflows. My focus is backend performance, secure data access and practical AI integration. Based in Hyderabad and available immediately for backend, full-stack and AI application engineering roles.',
+    'I build reliable Node.js APIs, multi-tenant SaaS, payment integrations and real-time workflows. My focus is backend performance, secure data access and practical AI integration. Open to backend, full-stack and AI application engineering roles.',
   socials: {
     linkedin: 'https://www.linkedin.com/in/upenderk6955/',
     github: 'https://github.com/Upender5',
