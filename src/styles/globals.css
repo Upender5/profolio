@@ -2,34 +2,32 @@
    Theme tokens
    =========================================================================== */
 :root {
-  /* Light color system — used across the whole site. Surfaces go from the
-     page background (--bg) up to white cards (--surface). Override these
-     tokens to retheme everything (pages, cards, diagrams) in one place. */
-  --bg: #f6f8fc;
-  --bg-2: #eef2f9;
-  --surface: #ffffff;
-  --surface-2: #f0f4fa;
-  --border: #d7dfee;
-  --border-soft: #e6ebf5;
+  /* Dark engineering workspace palette. */
+  --bg: #080d16;
+  --bg-2: #0d1624;
+  --surface: #111c2d;
+  --surface-2: #162338;
+  --border: #2b3b50;
+  --border-soft: #1c2b3e;
 
-  --text: #0f1729;
-  --muted: #51607a;
-  --faint: #8593ad;
+  --text: #f2f6fc;
+  --muted: #b1c0d4;
+  --faint: #8c9db6;
 
   /* Accents are darkened from the old dark-theme values so they stay legible
      as text and strokes on light surfaces. */
-  --blue: #2f6bff;
-  --cyan: #0a9fbf;
-  --purple: #7c5cf0;
-  --green: #10a37f;
-  --red: #e84860;
+  --blue: #77a9ff;
+  --cyan: #55dfd3;
+  --purple: #b4a0ff;
+  --green: #74e3ad;
+  --red: #ff8495;
 
   --accent: var(--cyan);
-  --accent-grad: linear-gradient(135deg, #0a9fbf 0%, #2f6bff 55%, #7c5cf0 100%);
+  --accent-grad: linear-gradient(120deg, #6ce8d9, #88b7ff);
 
   --radius: 14px;
   --radius-sm: 10px;
-  --shadow: 0 12px 30px rgba(20, 40, 90, 0.12);
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.30);
   --maxw: 1120px;
   --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
     Cantarell, 'Helvetica Neue', sans-serif;
@@ -112,7 +110,7 @@ p {
 
 .grid-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 1.25rem;
 }
 
@@ -299,3 +297,8 @@ footer.site-footer a {
     scroll-behavior: auto !important;
   }
 }
+
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+section[id] { scroll-margin-top: 90px; }
+.section-title {font-size:clamp(1.65rem, 3vw, 2.3rem); letter-spacing:-.035em;}
+@media(max-width:600px){.section{padding:2.6rem 0}.container{padding:0 1rem}.section-sub{margin-bottom:1.5rem}.diagram-wrap{padding:.7rem}}

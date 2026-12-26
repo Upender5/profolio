@@ -64,7 +64,7 @@ export default function ProjectCard({ project }) {
       <div className={styles.head}>
         <h3 className={styles.title}>{project.title}</h3>
         <span className={`chip ${project.kind === 'professional' ? 'tag-pro' : 'tag-personal'}`}>
-          {project.kind === 'professional' ? 'Professional' : 'Personal'}
+          {project.status || (project.kind === 'professional' ? 'Professional' : 'Personal')}
         </span>
       </div>
       <p className={styles.tagline}>{project.tagline}</p>

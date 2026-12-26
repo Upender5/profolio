@@ -6,16 +6,16 @@
 export const profile = {
   name: 'Kudurupaka Upender',
   shortName: 'Upender',
-  title: 'Senior Software Engineer',
-  tagline: 'Node.js · Software Engineering · REST APIs · Multi-tenant SaaS',
+  title: 'Backend & Full-Stack Engineer',
+  tagline: 'Node.js · TypeScript · SaaS · Production AI Integration',
   location: 'Hyderabad, Telangana, India',
   email: 'kudurupakaupender157@gmail.com',
   phone: '+91 7075306405',
-  yearsExperience: '4.6+',
+  yearsExperience: '4 years 6 months',
   summary:
-    'Senior Software Engineer with 4.6+ years designing, shipping, and operating production SaaS systems on Node.js. I own the backend end-to-end: data modeling, API design, multi-tenant architecture, auth, caching, background processing, and real-time pipelines — deployed on AWS. Core strength is building systems that scale: database-per-tenant isolation, idempotent event processing, and cache-driven latency reduction.',
+    'I build reliable Node.js APIs, multi-tenant SaaS, payment integrations and real-time workflows. My focus is backend performance, secure data access and practical AI integration. Based in Hyderabad and available immediately for backend, full-stack and AI application engineering roles.',
   socials: {
-    linkedin: 'https://www.linkedin.com/in/kudurupaka-upender-0b59368b/',
+    linkedin: 'https://www.linkedin.com/in/upenderk6955/',
     github: 'https://github.com/Upender5',
     npm: 'https://www.npmjs.com/~upender_k',
     email: 'mailto:kudurupakaupender157@gmail.com',
@@ -54,7 +54,7 @@ export const skills = [
   },
   {
     category: 'Frontend',
-    items: ['React', 'Next.js', 'JavaScript', 'TypeScript'],
+    items: ['React', 'JavaScript', 'TypeScript'],
   },
   {
     category: 'Cloud / DevOps',
@@ -64,6 +64,8 @@ export const skills = [
     category: 'Security',
     items: ['JWT', 'OAuth2', 'RBAC', 'HMAC-SHA256'],
   },
+  { category: 'AI integration', items: ['Claude API', 'Custom agents', 'Ollama experiments'] },
+  { category: 'Currently learning', items: ['Next.js (foundational)', 'GraphQL (foundational)', 'LLM evaluation'] },
   {
     category: 'Architecture',
     items: ['Microservices', 'Event-driven', 'Multi-tenant SaaS'],
@@ -72,43 +74,58 @@ export const skills = [
 
 export const experience = [
   {
-    role: 'Senior Software Engineer',
-    company: 'InfozIT Solutions Pvt Ltd. (Kapil Knowledge Hub)',
-    period: 'Dec 2024 – June 2026',
+    role: 'Software Developer',
+    company: 'InfozIT Solutions (Kapil Knowledge Hub)',
+    period: 'Dec 2024 – Jun 2026',
     location: 'Hyderabad',
     highlights: [
-      'Architected EmplaiHRMS end-to-end — data modeling, API design, auth, tenant isolation, async workflows across onboarding, attendance, payroll, and workflow modules.',
-      'Database-per-tenant isolation: on subscription, automated service generates isolated MySQL schema (~100 linked tables) via Sequelize migrations — zero cross-tenant leakage.',
-      'Global master-catalog DB for subdomain routing + separated audit/log DB for compliance events without impacting transaction throughput.',
-      'BullMQ worker pools for bulk CSV/Excel import, policy-cascade updates, and monthly payroll — micro-batch processing without locking core tables.',
-      'JWT auth with tenant-level RBAC; AES-256-encrypted PDFs in S3 via short-lived presigned URLs.',
-      'Redis caching cut API latency ~60% (500ms → 200ms) on high-traffic endpoints.',
+      'Promoted to Senior Software Developer on 26 Dec 2025.',
+      'Automated database-per-tenant provisioning and migrations; implemented authentication, RBAC and subscription-based access.',
+      'Reduced API response time from approximately 500 ms to under 200 ms with Redis caching; built real-time Socket.IO notifications.',
+      'Built Razorpay webhooks with HMAC verification and Redis idempotency guards, plus eSSL biometric synchronization.',
+      'Developed BullMQ background jobs with retries and dead-letter handling; deployed with Docker, PM2 and GitHub Actions.',
+      'Integrated Claude and a custom agent for structured admin-only HR reports, anonymizing sensitive employee data.',
+    ],
+  },
+  {
+    role: 'Associate Backend Developer',
+    company: 'iBridge Digital',
+    period: 'Aug 2023 – Sep 2024',
+    location: 'Hyderabad',
+    highlights: [
+      'Rebuilt MediaWall digital signage SaaS using Node.js, React and MongoDB; developed 15+ REST APIs.',
+      'Integrated YouTube and Facebook APIs using OAuth 2.0 to support 100+ screens; optimized MongoDB indexes and aggregation pipelines.',
+      'Implemented real-time device/dashboard synchronization with Socket.IO and Redis Pub/Sub, Razorpay subscription billing and BullMQ retries.',
     ],
   },
   {
     role: 'Backend Developer',
-    company: 'iBridge Digital Pvt Ltd',
-    period: 'Aug 2023 – Sep 2024',
+    company: 'Rubus Digital Pvt. Ltd. (transferred following Envision demerger)',
+    period: 'Apr 2023 – Jun 2023',
     location: 'Hyderabad',
     highlights: [
-      'Built scalable backend services with Node.js and Express.js following RESTful best practices.',
-      'Designed and optimized PostgreSQL schemas, complex joins, and indexed queries for performance-critical features.',
-      'Secure authentication with JWT and OAuth2 for third-party integrations (YouTube, Facebook APIs).',
-      'Razorpay payment gateway with subscription billing and event-driven webhook handling.',
-      'Redis caching to reduce database load and improve API response times.',
+      'Developed multilingual content services with bulk insertion and keyword management.',
+      'Built a schema-aware Node.js/PostgreSQL query builder for joins, filters and groupings.',
+      'Wrote Jest tests and regression reports for API endpoints.',
     ],
   },
   {
-    role: 'Trainee Software Developer',
-    company: 'Rubus Digital Pvt. Ltd. (Demerged from Envision Enterprise Pvt. Ltd.)',
-    period: 'Aug 2021 – Jul 2023',
+    role: 'Backend Developer',
+    company: 'Envision Enterprise Solutions Pvt. Ltd.',
+    period: 'Dec 2021 – Mar 2023',
     location: 'Hyderabad',
     highlights: [
-      'Backend services and RESTful APIs with Node.js, PostgreSQL, and ORM-based modeling.',
-      'Real-time systems using Redis Pub/Sub and MQTT for live event monitoring and message processing.',
-      'Containerized desktop and web applications using Electron.js and Node.js backend services.',
-      'CI/CD pipeline maintenance and QA processes ensuring production stability.',
+      'Developed Node.js/Koa REST APIs, ETL utilities and PostgreSQL middleware.',
+      'Built QR-based vehicle entry/exit tracking for IWAI with Electron.js and QR scanners.',
+      'Integrated MQTT and Redis Pub/Sub for near-real-time gate synchronization; wrote Jest and Postman tests and supported CI/CD.',
     ],
+  },
+  {
+    role: 'Backend Developer Intern',
+    company: 'Envision Enterprise Solutions Pvt. Ltd.',
+    period: 'Oct 2021 – Dec 2021',
+    location: 'Hyderabad',
+    highlights: ['Completed backend development internship before transitioning into full-time employment.'],
   },
 ];
 
@@ -133,8 +150,8 @@ export const education = [
 export const skeletographia = {
   root: 'UPENDER',
   nodes: [
-    { id: 'upender', label: 'UPENDER', sub: 'Senior Backend Engineer', parent: null, group: 'root' },
-    { id: 'engineering', label: 'ENGINEERING', sub: '4.6+ years production', parent: 'upender', group: 'level1' },
+    { id: 'upender', label: 'UPENDER', sub: 'Backend Engineer', parent: null, group: 'root' },
+    { id: 'engineering', label: 'ENGINEERING', sub: '4 years 6 months', parent: 'upender', group: 'level1' },
     { id: 'backend', label: 'BACKEND', sub: 'Node.js · Express', parent: 'engineering', group: 'branch' },
     { id: 'data', label: 'DATA', sub: 'MySQL · PostgreSQL · MongoDB', parent: 'engineering', group: 'branch' },
     { id: 'cloud', label: 'CLOUD', sub: 'AWS · Docker · CI/CD', parent: 'engineering', group: 'branch' },
@@ -150,7 +167,7 @@ export const skeletographia = {
     { id: 'redis', label: 'Redis', sub: 'Cache · Pub/Sub · Queue', parent: 'data', group: 'leaf' },
     { id: 'bullmq', label: 'BullMQ', sub: 'Job queues', parent: 'data', group: 'leaf' },
     // Cloud leaf nodes
-    { id: 'aws', label: 'AWS', sub: 'EC2 · S3 · Cloud SQL', parent: 'cloud', group: 'leaf' },
+    { id: 'aws', label: 'AWS', sub: 'EC2 · S3', parent: 'cloud', group: 'leaf' },
     { id: 'docker', label: 'Docker', sub: 'Containers', parent: 'cloud', group: 'leaf' },
     { id: 'cicd', label: 'CI/CD', sub: 'GitHub Actions', parent: 'cloud', group: 'leaf' },
     // Architecture
@@ -223,7 +240,7 @@ export const skeletographia = {
       title: 'AWS',
       usedFor: ['Hosting', 'Object storage', 'Database', 'CDN'],
       projects: ['EmplaiHRMS'],
-      concepts: ['EC2 + PM2 clustering', 'S3 encrypted storage', 'Presigned URLs', 'Cloud SQL'],
+      concepts: ['EC2 + PM2 clustering', 'S3 encrypted storage', 'Presigned URLs'],
     },
   },
 };
@@ -245,7 +262,7 @@ export const engineeringDecisions = [
     title: 'Why database-per-tenant?',
     problem: 'Shared-database multi-tenancy risks data leakage between tenants at scale. Query middleware can help but is a single point of failure.',
     decision: 'Each tenant gets a fully isolated MySQL schema, provisioned automatically on subscription. The gateway resolves the tenant from the subdomain and binds the connection.',
-    tradeoff: 'More complex provisioning and migration pipelines, but zero cross-tenant data risk and per-tenant performance isolation.',
+    tradeoff: 'More complex provisioning and migration pipelines, but stronger tenant isolation and per-tenant performance isolation.',
   },
   {
     title: 'Why MySQL for HRMS?',
@@ -522,7 +539,7 @@ export const projects = [
       },
       {
         title: 'Idempotent webhooks & real-time sync',
-        body: ['Razorpay webhooks are verified by recomputing an HMAC-SHA256 of the raw body and comparing it to the X-Razorpay-Signature header — fake "payment success" calls are rejected. To handle guaranteed re-delivery, a Redis SETNX guard on the unique event id ensures each event is processed exactly once; duplicates return 200 OK and skip the business logic.', 'Because background workers and web servers are separate processes, stream-health changes propagate through Redis Pub/Sub: a worker publishes an event, every Express node subscribed to the channel receives it, and the node holding the user\'s Socket.IO connection pushes an instant "Stream Disconnected" alert — no polling.'],
+        body: ['Razorpay webhooks are verified by recomputing an HMAC-SHA256 of the raw body and comparing it to the X-Razorpay-Signature header — fake "payment success" calls are rejected. To handle guaranteed re-delivery, a Redis SETNX guard on the unique event id helps deduplicate repeated event IDs; durable transaction state and retry handling are still needed to cover failures.', 'Because background workers and web servers are separate processes, stream-health changes propagate through Redis Pub/Sub: a worker publishes an event, every Express node subscribed to the channel receives it, and the node holding the user\'s Socket.IO connection pushes an instant "Stream Disconnected" alert — no polling.'],
       },
     ],
   },
@@ -594,68 +611,38 @@ export const projects = [
   // 4. InvestIQ (personal — fintech)
   // =========================================================================
   {
-    slug: 'investiq',
-    title: 'InvestIQ',
-    kind: 'personal',
-    tagline: 'Investment App for Indian College Students',
+    slug: 'investiq', title: 'InvestIQ', kind: 'personal', status: 'In development',
+    tagline: 'Financial literacy and investing simulation for students',
+    role: 'Solo project',
+    summary: 'A student-first financial education product in development. The goal is to make investment concepts approachable through learning, simulated portfolios and plain-language AI assistance.',
+    stack: ['Next.js', 'React', 'TypeScript', 'Spring Boot', 'FastAPI', 'PostgreSQL'],
+    highlights: ['Exploring a mobile-first learning and simulation experience.', 'Separating financial-domain services from the experimental AI layer.', 'Prioritizing educational content, simulated data and responsible explanations before live financial integrations.'],
+    metrics: [{ value: 'MVP', label: 'In development' }, { value: '18–25', label: 'Target learners' }, { value: 'Simulation', label: 'Learning focus' }],
+    docs: [{ title: 'Roadmap', body: ['Validate the learning experience with students, complete the educational AI workflow and test safeguards. No live investments or personalized regulated advice are offered by this portfolio.'] }],
+    architecture: { name: 'Planned service boundaries', nodes: [
+      {id:'ui', label:'Web / Mobile', sub:'Learning and simulation', x:20,y:95,accent:'blue'},
+      {id:'api', label:'API gateway', sub:'Identity and routing', x:220,y:95,accent:'cyan'},
+      {id:'fin', label:'Finance service', sub:'Simulation', x:420,y:25,accent:'green'},
+      {id:'ai', label:'AI service', sub:'Educational guidance', x:420,y:170,accent:'purple'},
+      {id:'db', label:'PostgreSQL', sub:'Learning data', x:620,y:95,accent:'green'}
+    ], edges:[{from:'ui',to:'api'},{from:'api',to:'fin'},{from:'api',to:'ai'},{from:'fin',to:'db'},{from:'ai',to:'db'}] }
+  },
+  {
+    slug: 'eip', title: 'Engineering Intelligence Platform', kind: 'personal', status: 'Experimental prototype',
+    tagline: 'Local-first AI-assisted engineering workflows',
     role: 'Solo build',
-    summary:
-      'A beginner-friendly investing app built for Indian college students — portfolio tracking, plain-language investment insights, and personalized fund recommendations. A responsive Next.js/React frontend sits over a polyglot microservices monorepo: Java Spring Boot owns the core financial and transaction services, while Python FastAPI powers the AI risk-scoring and recommendation layer.',
-    stack: ['Next.js', 'React', 'TypeScript', 'Java', 'Spring Boot', 'Python', 'FastAPI', 'PostgreSQL', 'Microservices'],
-    highlights: [
-      'Built a responsive Next.js/React frontend for portfolio tracking and investment insights, with type-safe API integration in TypeScript.',
-      'Architected a monorepo with Java Spring Boot microservices for core financial/transaction services and Python FastAPI services for the AI/recommendation layer.',
-      'Designed and deployed real-time automated risk scoring and a personalized fund-recommendation layer using Python FastAPI services.',
-      'Separated concerns across services so the financial core and the AI layer scale and deploy independently.',
-    ],
-    metrics: [
-      { value: 'Monorepo', label: 'Microservices' },
-      { value: 'Polyglot', label: 'Node · Java · Python' },
-      { value: 'Real-time', label: 'Risk scoring' },
-    ],
-    architecture: {
-      name: 'Polyglot Microservices Monorepo',
-      nodes: [
-        { id: 'web', label: 'Next.js / React', sub: 'portfolio UI', x: 30, y: 150, accent: 'blue' },
-        { id: 'gw', label: 'API Gateway', sub: 'TS · auth', x: 220, y: 150, accent: 'cyan' },
-        { id: 'fin', label: 'Spring Boot', sub: 'financial / txns', x: 420, y: 60, accent: 'green' },
-        { id: 'ai', label: 'FastAPI', sub: 'risk · recommend', x: 420, y: 240, accent: 'purple' },
-        { id: 'db', label: 'PostgreSQL', sub: 'accounts · holdings', x: 620, y: 60, accent: 'green' },
-        { id: 'ml', label: 'Risk Engine', sub: 'scoring models', x: 620, y: 240, accent: 'purple' },
-      ],
-      edges: [
-        { from: 'web', to: 'gw', animated: true },
-        { from: 'gw', to: 'fin', animated: true },
-        { from: 'gw', to: 'ai', animated: true },
-        { from: 'fin', to: 'db', animated: true },
-        { from: 'ai', to: 'ml', animated: true, dashed: true },
-        { from: 'ai', to: 'db', animated: true, dashed: true },
-      ],
-    },
-    journey: {
-      title: 'From signup to a personalized recommendation',
-      stages: [
-        { phase: 'Sign up', title: 'Create account', desc: 'Student registers through the Next.js app; auth handled at the gateway.', accent: 'blue' },
-        { phase: 'Track', title: 'Add a portfolio', desc: 'Enter holdings; the Spring Boot financial service records accounts and transactions.', accent: 'cyan' },
-        { phase: 'Learn', title: 'Get insights', desc: 'Plain-language insights explain performance in terms a beginner understands.', accent: 'green' },
-        { phase: 'Score', title: 'Risk scoring', desc: 'FastAPI scores portfolio risk in real time from the holdings and market signals.', accent: 'purple' },
-        { phase: 'Recommend', title: 'Suggest funds', desc: 'The recommendation layer suggests funds matched to the student\'s risk profile.', accent: 'red' },
-      ],
-    },
-    docs: [
-      {
-        title: 'What it does',
-        body: ['InvestIQ is an investing app aimed at Indian college students taking their first steps into the market. Instead of an intimidating trading terminal, it focuses on tracking a portfolio, explaining performance in plain language, and recommending funds that fit the user — so a beginner can start with confidence.', 'The headline surfaces are portfolio tracking, beginner-friendly investment insights, automated risk scoring, and personalized fund recommendations.'],
-      },
-      {
-        title: 'Polyglot microservices monorepo',
-        body: ['The codebase is a single monorepo split into independently deployable services. A responsive Next.js/React frontend (TypeScript end to end) talks to an API gateway, which routes to the right backend service.', 'Java Spring Boot owns the core financial domain — accounts, holdings, and transactions — where correctness and strong typing matter most. Python FastAPI powers the AI layer: real-time risk scoring and the fund-recommendation engine, where the Python data/ML ecosystem is the natural fit. Keeping these in separate services lets the financial core and the AI layer evolve, scale, and deploy on their own.'],
-      },
-      {
-        title: 'Why it is on this portfolio',
-        body: ['InvestIQ shows full-stack range in one project: a polished React/Next.js frontend, a strongly-typed Java service for the money-handling core, and a Python service for the AI/recommendation layer — all wired together as a clean microservices monorepo.'],
-      },
-    ],
+    summary: 'EIP explores repository-aware engineering assistance: scan a project, surface findings, propose changes, obtain human approval and verify with tests.',
+    stack: ['Node.js','TypeScript','Ollama','Local LLMs','Structured output','Testing'],
+    highlights: ['Repository context and project memory for engineering workflows.', 'Provider abstraction, deterministic review checks, structured recommendations and human-approved changes.', 'Evaluating local code-review models using synthetic examples and deterministic tests; benchmark results remain under review.', 'Two deliberately failing Node.js tests were reproduced and passed after human-reviewed repairs. The model was advisory, not autonomous.'],
+    metrics: [{value:'2/2',label:'Proof-of-concept tests passed after review'},{value:'Human',label:'Approval before changes'},{value:'Advisory',label:'Model role'}],
+    architecture: {name:'Human-reviewed engineering workflow', nodes:[
+      {id:'repo',label:'Repository',sub:'Read context',x:20,y:95,accent:'blue'},
+      {id:'checks',label:'Static checks',sub:'Deterministic findings',x:220,y:25,accent:'cyan'},
+      {id:'llm',label:'Local model',sub:'Advisory analysis',x:220,y:165,accent:'purple'},
+      {id:'review',label:'Human review',sub:'Approve proposed changes',x:420,y:95,accent:'green'},
+      {id:'tests',label:'Test runner',sub:'Verify or roll back',x:620,y:95,accent:'cyan'}
+    ],edges:[{from:'repo',to:'checks'},{from:'repo',to:'llm'},{from:'checks',to:'review'},{from:'llm',to:'review'},{from:'review',to:'tests'}]},
+    docs: [{title:'What the experiment proved',body:['Local model experiments demonstrate why an LLM cannot replace deterministic validation. Human review and schema validation are essential. The two-test proof of concept is not evidence of reliable autonomous repair; broader benchmark results remain under review.']},{title:'Next steps',body:['Expand the benchmark suite, compare providers, validate structured output and integrate test-backed change proposals with the repository workflow. Source is private; the Engineering Lab contains a synthetic demonstration.']}],
   },
 
   // =========================================================================
@@ -791,7 +778,7 @@ export const projects = [
   },
 ];
 
-export const featuredSlugs = ['emplaihrms', 'mediawall', 'iwai-gate'];
+export const featuredSlugs = ['emplaihrms', 'mediawall', 'eip'];
 
 export function getProject(slug) {
   return projects.find((p) => p.slug === slug);

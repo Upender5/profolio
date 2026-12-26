@@ -43,7 +43,7 @@ export default async function ProjectDetail({ params }) {
 
           <div className={styles.headRow}>
             <span className={`chip ${project.kind === 'professional' ? 'tag-pro' : 'tag-personal'}`}>
-              {project.kind === 'professional' ? 'Professional' : 'Personal'}
+              {project.status || (project.kind === 'professional' ? 'Professional' : 'Personal')}
             </span>
             {project.live && (
               <a href={project.live} target="_blank" rel="noopener noreferrer" className={styles.live}>
@@ -88,9 +88,11 @@ export default async function ProjectDetail({ params }) {
 
           {project.kind === 'personal' && (
             <p className={styles.note}>
-              Personal project — built to explore and demonstrate backend systems concepts.
+              Personal project — prototype, not a production deployment.
             </p>
           )}
+
+          {project.slug === 'eip' && <Link href="/lab" className="btn btn-primary">Try the synthetic AI review demo →</Link>}
 
           {/* User journey — the animated setup → usage sequence */}
           {project.journey && (

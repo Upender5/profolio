@@ -15,7 +15,7 @@ export default function AboutPage() {
           <span className="eyebrow">About</span>
           <h1 className={styles.name}>{profile.name}</h1>
           <p className={styles.role}>
-            {profile.title} · {profile.location} · {profile.yearsExperience} years
+            {profile.title} · {profile.location} · {profile.yearsExperience}
           </p>
           <p className={styles.bio}>{profile.summary}</p>
 
@@ -45,7 +45,7 @@ export default function AboutPage() {
           <h2 className={styles.h2}>Technical Skills</h2>
           <div className={styles.skills}>
             {/* Skills inline to avoid client component for static content */}
-            {['Backend', 'Databases', 'Caching', 'Frontend', 'Cloud', 'Security', 'Architecture'].map(
+            {['Backend', 'Databases', 'Caching', 'Frontend', 'Cloud', 'Security', 'Architecture', 'AI integration', 'Currently learning'].map(
               (cat) => (
                 <div key={cat} className={styles.skillGroup}>
                   <h4>{cat}</h4>
@@ -85,10 +85,12 @@ function getSkillsForCategory(cat) {
     Backend: ['Node.js', 'Express.js', 'Koa.js', 'REST APIs'],
     Databases: ['MySQL', 'PostgreSQL', 'MongoDB', 'MS SQL'],
     Caching: ['Redis', 'BullMQ', 'Pub/Sub', 'MQTT'],
-    Frontend: ['React', 'Next.js', 'JavaScript', 'TypeScript'],
+    Frontend: ['React', 'JavaScript', 'TypeScript'],
     Cloud: ['AWS', 'Docker', 'CI/CD', 'PM2'],
     Security: ['JWT', 'OAuth2', 'RBAC', 'HMAC-SHA256'],
     Architecture: ['Microservices', 'Event-driven', 'Multi-tenant SaaS'],
+    'AI integration': ['Claude API', 'Custom agents', 'Ollama experiments'],
+    'Currently learning': ['Next.js fundamentals', 'GraphQL fundamentals', 'LLM evaluation'],
   };
   return map[cat] || [];
 }
